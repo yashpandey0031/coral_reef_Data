@@ -1,0 +1,1707 @@
+aphia_id,scientific_name,authority,parent_id,valid_name
+135177,Vaughanella concinna,"Gravier, 1915",135106,Vaughanella concinna
+1543530,Vaughanella hexagona,"Kitahara & Cairns, 2021",135106,Vaughanella hexagona
+286898,Vaughanella margaritata,"(Jourdan, 1895)",135106,Vaughanella margaritata
+286899,Vaughanella multipalifera,"Cairns, 1995",135106,Vaughanella multipalifera
+286900,Vaughanella oreophila,"Keller, 1981",135106,Vaughanella oreophila
+1450194,Stephanocyathus andrewianus,"(Milne Edwards & Haime, 1848)",135102,Stephanocyathus andrewianus
+1543518,Stephanocyathus (Stephanocyathus) cidaris,"Kitahara & Cairns, 2021",508446,Stephanocyathus (Stephanocyathus) cidaris
+135170,Stephanocyathus (Stephanocyathus) crassus,"(Jourdan, 1895)",508446,Stephanocyathus (Stephanocyathus) crassus
+286852,Stephanocyathus (Stephanocyathus) diadema,"(Moseley, 1876)",508446,Stephanocyathus (Stephanocyathus) diadema
+286854,Stephanocyathus (Stephanocyathus) imperialis,"Cairns, 2004",508446,Stephanocyathus (Stephanocyathus) imperialis
+508886,Stephanocyathus (Stephanocyathus) isabellae,"Reyes, Santodomingo & Cairns, 2009",508446,Stephanocyathus (Stephanocyathus) isabellae
+286855,Stephanocyathus (Stephanocyathus) laevifundus,"Cairns, 1977",508446,Stephanocyathus (Stephanocyathus) laevifundus
+135171,Stephanocyathus (Stephanocyathus) moseleyanus,"(Sclater, 1886)",508446,Stephanocyathus (Stephanocyathus) moseleyanus
+286856,Stephanocyathus (Stephanocyathus) paliferus,"Cairns, 1977",508446,Stephanocyathus (Stephanocyathus) paliferus
+286857,Stephanocyathus (Stephanocyathus) platypus,"(Moseley, 1876)",508446,Stephanocyathus (Stephanocyathus) platypus
+286858,Stephanocyathus (Stephanocyathus) regius,"Cairns & Zibrowius, 1997",508446,Stephanocyathus (Stephanocyathus) regius
+135169,Stephanocyathus (Odontocyathus) campaniformis,"(Marenzeller, 1904)",508447,Stephanocyathus (Odontocyathus) campaniformis
+286851,Stephanocyathus (Odontocyathus) coronatus,"(Pourtalès, 1867)",508447,Stephanocyathus (Odontocyathus) coronatus
+135172,Stephanocyathus (Odontocyathus) nobilis,"(Moseley, 1876)",508447,Stephanocyathus (Odontocyathus) nobilis
+286853,Stephanocyathus (Acinocyathus) explanans,"(Marenzeller, 1904)",508448,Stephanocyathus (Acinocyathus) explanans
+286859,Stephanocyathus (Acinocyathus) spiniger,"(Marenzeller, 1888)",508448,Stephanocyathus (Acinocyathus) spiniger
+289911,Ericiocyathus echinatus,"Cairns & Zibrowius, 1997",267420,Ericiocyathus echinatus
+287782,Psammocora albopicta,"Benzoni, 2006",204148,Psammocora albopicta
+766867,Psammocora columna,"Dana, 1846",204148,Psammocora columna
+207267,Psammocora contigua,"(Esper, 1794)",204148,Psammocora contigua
+207260,Psammocora digitata,"Milne Edwards & Haime, 1851",204148,Psammocora digitata
+851840,Psammocora eldredgei,"Randall, 2015",204148,Psammocora eldredgei
+766865,Psammocora exesa,"Dana, 1846",204148,Psammocora exesa
+718603,Psammocora haimiana,"Milne Edwards & Haime, 1851",204148,Psammocora haimiana
+207261,Psammocora nierstraszi,"Van der Horst, 1921",204148,Psammocora nierstraszi
+207271,Psammocora profundacella,"Gardiner, 1898",204148,Psammocora profundacella
+287784,Psammocora stellata,"(Verrill, 1866)",204148,Psammocora stellata
+206976,Stylophora danae,"Milne Edwards & Haime, 1850",204068,Stylophora danae
+868028,Stylophora ehrenbergi,"Milne Edwards & Haime, 1850",204068,Stylophora ehrenbergi
+411291,Stylophora flabellata,"Quelch, 1886",204068,Stylophora flabellata
+206985,Stylophora kuehlmanni,"Scheer & Pillai, 1983",204068,Stylophora kuehlmanni
+1291089,Stylophora lobata,"Gardiner, 1898",204068,Stylophora lobata
+287777,Stylophora madagascarensis,"Veron, 2000",204068,Stylophora madagascarensis
+206984,Stylophora mamillata,"Scheer & Pillai, 1983",204068,Stylophora mamillata
+206982,Stylophora pistillata,"(Esper, 1792)",204068,Stylophora pistillata
+206980,Stylophora subseriata,"(Hemprich & Ehrenberg, 1834)",204068,Stylophora subseriata
+206977,Stylophora wellsi,"Scheer, 1964",204068,Stylophora wellsi
+430679,Seriatopora aculeata,"Quelch, 1886",205121,Seriatopora aculeata
+206969,Seriatopora caliendrum,"Hemprich & Ehrenberg, 1834",205121,Seriatopora caliendrum
+288066,Seriatopora dendritica,"Veron, 2000",205121,Seriatopora dendritica
+763800,Seriatopora guttata,"Veron, 2000",205121,Seriatopora guttata
+206973,Seriatopora hystrix,"Dana, 1846",205121,Seriatopora hystrix
+869381,Seriatopora lineata,"(Linnaeus, 1758)",205121,Seriatopora lineata
+206972,Seriatopora octoptera,"Hemprich & Ehrenberg, 1834",205121,Seriatopora octoptera
+869394,Seriatopora spinosa,"Milne Edwards, 1860",205121,Seriatopora spinosa
+206974,Seriatopora stellata,"Quelch, 1886",205121,Seriatopora stellata
+759099,Pocillopora acuta,"Lamarck, 1816",206938,Pocillopora acuta
+742669,Pocillopora aliciae,"Schmidt-Roach, Miller & Andreakis, 2013",206938,Pocillopora aliciae
+430671,Pocillopora ankeli,"Scheer & Pillai, 1974",206938,Pocillopora ankeli
+746694,Pocillopora bairdi,"Schmidt-Roach, 2014",206938,Pocillopora bairdi
+206951,Pocillopora brevicornis,"Lamarck, 1816",206938,Pocillopora brevicornis
+289246,Pocillopora capitata,"Verrill, 1864",206938,Pocillopora capitata
+206953,Pocillopora damicornis,"(Linnaeus, 1758)",206938,Pocillopora damicornis
+763797,Pocillopora effusa,"Veron, 2000",206938,Pocillopora effusa
+206956,Pocillopora elegans,"Dana, 1846",206938,Pocillopora elegans
+206957,Pocillopora favosa,"Hemprich & Ehrenberg, 1834",206938,Pocillopora favosa
+289248,Pocillopora fungiformis,"Veron, 2000",206938,Pocillopora fungiformis
+206952,Pocillopora grandis,"Dana, 1846",206938,Pocillopora grandis
+289249,Pocillopora indiania,"Veron, 2000",206938,Pocillopora indiania
+289250,Pocillopora inflata,"Glynn, 1999",206938,Pocillopora inflata
+289251,Pocillopora kelleheri,"Veron, 2000",206938,Pocillopora kelleheri
+206959,Pocillopora ligulata,"Dana, 1846",206938,Pocillopora ligulata
+206965,Pocillopora mauritiana,"Brüggemann, 1877",206938,Pocillopora mauritiana
+206964,Pocillopora meandrina,"Dana, 1846",206938,Pocillopora meandrina
+411253,Pocillopora molokensis,"Vaughan, 1907",206938,Pocillopora molokensis
+1717512,Pocillopora tuahiniensis,"Johnston & Burgess, 2023",206938,Pocillopora tuahiniensis
+206954,Pocillopora verrucosa,"(Ellis & Solander, 1786)",206938,Pocillopora verrucosa
+289252,Pocillopora woodjonesi,"Vaughan, 1918",206938,Pocillopora woodjonesi
+289253,Pocillopora zelli,"Veron, 2000",206938,Pocillopora zelli
+287104,Madracis asanoi,"Yabe & Sugiyama, 1936",135125,Madracis asanoi
+135211,Madracis asperula,"Milne Edwards & Haime, 1849",135125,Madracis asperula
+430664,Madracis auretenra,"Locke, Weil & Coates, 2007",135125,Madracis auretenra
+287105,Madracis brueggemanni,"(Ridley, 1881)",135125,Madracis brueggemanni
+287106,Madracis carmabi,"Vermeij, Diekmann & Bak, 2003",135125,Madracis carmabi
+287107,Madracis decactis,"(Lyman, 1859)",135125,Madracis decactis
+287108,Madracis formosa,"Wells, 1973",135125,Madracis formosa
+493222,Madracis fragilis,"Neves & Johnsson, 2009",135125,Madracis fragilis
+287109,Madracis hellana,"Milne Edwards & Haime, 1850",135125,Madracis hellana
+208942,Madracis interjecta,"Marenzeller, 1907",135125,Madracis interjecta
+208944,Madracis kauaiensis,"Vaughan, 1907",135125,Madracis kauaiensis
+208943,Madracis kirbyi,"Veron & Pichon, 1976",135125,Madracis kirbyi
+287111,Madracis myriaster,"(Milne Edwards & Haime, 1850)",135125,Madracis myriaster
+135212,Madracis pharensis,"(Heller, 1868)",135125,Madracis pharensis
+135213,Madracis profunda,"Zibrowius, 1980",135125,Madracis profunda
+287112,Madracis senaria,"Wells, 1973",135125,Madracis senaria
+207493,Plesiastrea peroni,"Milne Edwards & Haime, 1857",206216,Plesiastrea peroni
+207494,Plesiastrea versipora,"(Lamarck, 1816)",206216,Plesiastrea versipora
+287843,Plerogyra cauliformis,"Ditlev, 2003",204353,Plerogyra cauliformis
+287844,Plerogyra diabolotus,"Ditlev, 2003",204353,Plerogyra diabolotus
+287845,Plerogyra discus,"Veron & Fenner, 2000",204353,Plerogyra discus
+287846,Plerogyra eurysepta,"Nemenzo, 1960",204353,Plerogyra eurysepta
+287847,Plerogyra multilobata,"Ditlev, 2003",204353,Plerogyra multilobata
+287848,Plerogyra simplex,"Rehberg, 1892",204353,Plerogyra simplex
+207498,Plerogyra sinuosa,"(Dana, 1846)",204353,Plerogyra sinuosa
+207497,Physogyra lichtensteini,"(Milne Edwards & Haime, 1851)",205439,Physogyra lichtensteini
+207522,Nemenzophyllia turbida,"Hodgson & Ross, 1982",204200,Nemenzophyllia turbida
+207387,Blastomussa loyae,"Head, 1978",205647,Blastomussa loyae
+207385,Blastomussa merleti,"(Wells, 1961)",205647,Blastomussa merleti
+766076,Blastomussa omanensis,"(Sheppard & Sheppard, 1991)",205647,Blastomussa omanensis
+766087,Blastomussa vivida,"Benzoni, Arrigoni & Hoeksema, 2014",205647,Blastomussa vivida
+207386,Blastomussa wellsi,"Wijsman-Best, 1973",205647,Blastomussa wellsi
+290548,Oulastrea crispata,"(Lamarck, 1816)",267660,Oulastrea crispata
+430678,Schizoculina africana,"(Thiel, 1928)",267829,Schizoculina africana
+291025,Schizoculina fissipara,"(Milne Edwards & Haime, 1850)",267829,Schizoculina fissipara
+290727,Petrophyllia rediviva,"(Wells & Alderslade, 1979)",267726,Petrophyllia rediviva
+287096,Oculina arbuscula,"Agassiz, 1880",135124,Oculina arbuscula
+287097,Oculina diffusa,"Lamarck, 1816",135124,Oculina diffusa
+135210,Oculina patagonica,"de Angelis D'Ossat, 1908",135124,Oculina patagonica
+287098,Oculina profunda,"Cairns, 1991",135124,Oculina profunda
+287099,Oculina robusta,"Pourtalès, 1871",135124,Oculina robusta
+287100,Oculina tenella,"Pourtalès, 1871",135124,Oculina tenella
+287101,Oculina valenciennesi,"Milne Edwards & Haime, 1850",135124,Oculina valenciennesi
+287102,Oculina varicosa,"Le Sueur, 1820",135124,Oculina varicosa
+1369909,Oculina virginea,"(Linnaeus, 1758)",135124,Oculina virginea
+287103,Oculina virgosa,"Squires, 1958",135124,Oculina virgosa
+287776,Cyathelia axillaris,"(Ellis & Solander, 1786)",204060,Cyathelia axillaris
+512137,Bathelia candida,"Moseley, 1880",512136,Bathelia candida
+287962,Montastraea cavernosa,"(Linnaeus, 1767)",204717,Montastraea cavernosa
+291124,Stephanophyllia complicata,"Moseley, 1876",267863,Stephanophyllia complicata
+291125,Stephanophyllia fungulus,"Alcock, 1902",267863,Stephanophyllia fungulus
+291126,Stephanophyllia neglecta,"Boschma, 1923",267863,Stephanophyllia neglecta
+290989,Rhombopsammia niphada,"Owens, 1986",267811,Rhombopsammia niphada
+1542876,Rhombopsammia owensae,"Kitahara & Cairns, 2021",267811,Rhombopsammia owensae
+290990,Rhombopsammia squiresi,"Owens, 1986",267811,Rhombopsammia squiresi
+1542870,Letepsammia acuta,"Kitahara & Cairns, 2021",267550,Letepsammia acuta
+290285,Letepsammia fissilis,"Cairns, 1995",267550,Letepsammia fissilis
+290286,Letepsammia formosissima,"(Moseley, 1876)",267550,Letepsammia formosissima
+290287,Letepsammia franki,"Owens, 1994",267550,Letepsammia franki
+290288,Letepsammia superstes,"(Ortmann, 1888)",267550,Letepsammia superstes
+173390,Leptopenus antarcticus,"Cairns, 1989",173386,Leptopenus antarcticus
+287466,Leptopenus discus,"Moseley, 1880",173386,Leptopenus discus
+287467,Leptopenus hypocoelus,"Moseley, 1880",173386,Leptopenus hypocoelus
+287468,Leptopenus solidus,"Keller, 1977",173386,Leptopenus solidus
+207495,Trachyphyllia geoffroyi,"(Audouin, 1826)",204973,Trachyphyllia geoffroyi
+289203,Platygyra acuta,"Veron, 2000",206621,Platygyra acuta
+763555,Platygyra carnosa,"Veron, 2000",206621,Platygyra carnosa
+289205,Platygyra contorta,"Veron, 1990",206621,Platygyra contorta
+207488,Platygyra crosslandi,"(Matthai, 1928)",206621,Platygyra crosslandi
+207487,Platygyra lamellina,"(Hemprich & Ehrenberg, 1834)",206621,Platygyra lamellina
+207490,Platygyra pini,"Chevalier, 1975",206621,Platygyra pini
+289206,Platygyra ryukyuensis,"Yabe & Sugiyama, 1935",206621,Platygyra ryukyuensis
+207486,Platygyra sinensis,"(Milne Edwards & Haime, 1849)",206621,Platygyra sinensis
+289207,Platygyra verweyi,"Wijsman-Best, 1976",206621,Platygyra verweyi
+289208,Platygyra yaeyamaensis,"(Eguchi & Shirai, 1977)",206621,Platygyra yaeyamaensis
+288353,Physophyllia ayleni,"(Wells, 1935)",205539,Physophyllia ayleni
+763554,Pectinia africana,"Veron, 2000",205685,Pectinia africana
+288403,Pectinia alcicornis,"(Saville Kent, 1871)",205685,Pectinia alcicornis
+288404,Pectinia crassa,"Ditlev, 2003",205685,Pectinia crassa
+288405,Pectinia elongata,"(Rehberg, 1892)",205685,Pectinia elongata
+207378,Pectinia lactuca,"(Pallas, 1766)",205685,Pectinia lactuca
+1263353,Pectinia laxa,"Nemenzo, 1983",205685,Pectinia laxa
+763539,Pectinia maxima,"(Moll & Best, 1984)",205685,Pectinia maxima
+207377,Pectinia paeonia,"(Dana, 1846)",205685,Pectinia paeonia
+763795,Pectinia pygmaea,"Veron, 2000",205685,Pectinia pygmaea
+288407,Pectinia teres,"Nemenzo & Montecillo, 1981",205685,Pectinia teres
+762398,Paramontastraea peresi,"(Faure & Pichon, 1978)",762396,Paramontastraea peresi
+762397,Paramontastraea salebrosa,"(Nemenzo, 1959)",762396,Paramontastraea salebrosa
+762399,Paramontastraea serageldini,"(Veron, 2000)",762396,Paramontastraea serageldini
+817177,Paragoniastrea australensis,"(Milne Edwards & Haime, 1857)",817176,Paragoniastrea australensis
+817178,Paragoniastrea deformis,"(Veron, 1990)",817176,Paragoniastrea deformis
+817179,Paragoniastrea russelli,"(Wells, 1954)",817176,Paragoniastrea russelli
+1758479,Paragoniastrea variabilis,"Kishi, Nomura & Fukami, 2024",817176,Paragoniastrea variabilis
+288394,Oulophyllia bennettae,"(Veron, Pichon & Wijsman-Best, 1977)",205663,Oulophyllia bennettae
+207485,Oulophyllia crispa,"Lamarck, 1816",205663,Oulophyllia crispa
+430670,Oulophyllia levis,"(Nemenzo, 1959)",205663,Oulophyllia levis
+1487779,Oulophyllia wellsi,"(Ma, 1959)",205663,Oulophyllia wellsi
+758260,Orbicella annularis,"(Ellis & Solander, 1786)",758259,Orbicella annularis
+758261,Orbicella faveolata,"(Ellis & Solander, 1786)",758259,Orbicella faveolata
+758262,Orbicella franksi,"(Gregory, 1895)",758259,Orbicella franksi
+207373,Mycedium elephantotus,"(Pallas, 1766)",203844,Mycedium elephantotus
+430669,Mycedium mancaoi,"Nemenzo, 1979",203844,Mycedium mancaoi
+287735,Mycedium robokaki,"Moll & Best, 1984",203844,Mycedium robokaki
+287736,Mycedium spina,"Ditlev, 2003",203844,Mycedium spina
+287737,Mycedium steeni,"Veron, 2000",203844,Mycedium steeni
+287738,Mycedium umbra,"Veron, 2000",203844,Mycedium umbra
+207407,Merulina ampliata,"(Ellis & Solander, 1786)",206610,Merulina ampliata
+1465792,Merulina cylindrica,"(Milne Edwards & Haime, 1849)",206610,Merulina cylindrica
+833408,Merulina rotunda,"Nemenzo, 1959",206610,Merulina rotunda
+289198,Merulina scabricula,"Dana, 1846",206610,Merulina scabricula
+207408,Merulina scheeri,"Head, 1983",206610,Merulina scheeri
+739884,Merulina triangularis,"(Veron & Pichon, 1980)",206610,Merulina triangularis
+287785,Leptoria irregularis,"Veron, 1990",204155,Leptoria irregularis
+207477,Leptoria phrygia,"(Ellis & Solander, 1786)",204155,Leptoria phrygia
+287995,Hydnophora bonsai,"Veron, 1990",204976,Hydnophora bonsai
+207403,Hydnophora exesa,"(Pallas, 1766)",204976,Hydnophora exesa
+287996,Hydnophora grandis,"Gardiner, 1904",204976,Hydnophora grandis
+207402,Hydnophora microconos,"(Lamarck, 1816)",204976,Hydnophora microconos
+287997,Hydnophora pilosa,"Veron, 1985",204976,Hydnophora pilosa
+207406,Hydnophora rigida,"(Dana, 1846)",204976,Hydnophora rigida
+207463,Goniastrea columella,"Crossland, 1948",205082,Goniastrea columella
+207466,Goniastrea edwardsi,"Chevalier, 1971",205082,Goniastrea edwardsi
+288026,Goniastrea favulus,"(Dana, 1846)",205082,Goniastrea favulus
+288027,Goniastrea minuta,"Veron, 2000",205082,Goniastrea minuta
+207464,Goniastrea pectinata,"(Hemprich & Ehrenberg, 1834)",205082,Goniastrea pectinata
+288028,Goniastrea ramosa,"Veron, 2000",205082,Goniastrea ramosa
+207461,Goniastrea retiformis,"(Lamarck, 1816)",205082,Goniastrea retiformis
+763067,Goniastrea stelligera,"(Dana, 1846)",205082,Goniastrea stelligera
+288029,Goniastrea thecata,"Veron, DeVantier & Turak, 2000",205082,Goniastrea thecata
+207449,Favites abdita,"(Ellis & Solander, 1786)",206158,Favites abdita
+207452,Favites acuticollis,"(Ortmann, 1889)",206158,Favites acuticollis
+207451,Favites chinensis,"(Verrill, 1866)",206158,Favites chinensis
+763489,Favites colemani,"(Veron, 2000)",206158,Favites colemani
+207455,Favites complanata,"(Hemprich & Ehrenberg, 1834)",206158,Favites complanata
+207457,Favites favosa,"(Ellis & Solander, 1786)",206158,Favites favosa
+207444,Favites flexuosa,"(Dana, 1846)",206158,Favites flexuosa
+207447,Favites halicora,"(Hemprich & Ehrenberg, 1834)",206158,Favites halicora
+1289661,Favites magnistellata,"(Milne Edwards & Haime, 1849)",206158,Favites magnistellata
+758217,Favites melicerum,"(Ehrenberg, 1834)",206158,Favites melicerum
+763551,Favites micropentagonus,"Veron, 2000",206158,Favites micropentagonus
+743908,Favites monticularis,"Mondal, Raghunathan & Venkataraman, 2013",206158,Favites monticularis
+763552,Favites paraflexuosus,"Veron, 2000",206158,Favites paraflexuosus
+207446,Favites pentagona,"(Esper, 1790)",206158,Favites pentagona
+207445,Favites rotundata,"Veron, Pichon & Wijsman-Best, 1977",206158,Favites rotundata
+759205,Favites solidocolumellae,"Latypov, 2006",206158,Favites solidocolumellae
+430662,Favites spinosa,"(Klunzinger, 1879)",206158,Favites spinosa
+288823,Favites stylifera,"Yabe & Sugiyama, 1937",206158,Favites stylifera
+763525,Favites valenciennesii,"(Milne Edwards & Haime, 1849)",206158,Favites valenciennesii
+430663,Favites vasta,"(Klunzinger, 1879)",206158,Favites vasta
+288340,Echinopora ashmorensis,"Veron, 1990",205519,Echinopora ashmorensis
+288341,Echinopora forskaliana,"(Milne Edwards & Haime, 1849)",205519,Echinopora forskaliana
+207422,Echinopora fruticulosa,"(Ehrenberg, 1834)",205519,Echinopora fruticulosa
+207418,Echinopora gemmacea,"(Lamarck, 1816)",205519,Echinopora gemmacea
+207420,Echinopora hirsutissima,"Milne Edwards & Haime, 1849",205519,Echinopora hirsutissima
+288342,Echinopora horrida,"Dana, 1846",205519,Echinopora horrida
+207421,Echinopora lamellosa,"(Esper, 1791)",205519,Echinopora lamellosa
+288344,Echinopora mammiformis,"(Nemenzo, 1959)",205519,Echinopora mammiformis
+1341443,Echinopora pacifica,"Veron, 1990",205519,Echinopora pacifica
+288346,Echinopora robusta,"Veron, 2000",205519,Echinopora robusta
+288347,Echinopora taylorae,"(Veron, 2000)",205519,Echinopora taylorae
+288348,Echinopora tiranensis,"Veron, Turak & DeVantier, 2000",205519,Echinopora tiranensis
+758223,Dipsastraea albida,"(Veron, 2000)",718746,Dipsastraea albida
+762753,Dipsastraea amicorum,"(Milne Edwards & Haime, 1849)",718746,Dipsastraea amicorum
+759209,Dipsastraea camranensis,"(Latypov, 2013)",718746,Dipsastraea camranensis
+758238,Dipsastraea danai,"(Milne Edwards & Haime, 1857)",718746,Dipsastraea danai
+888171,Dipsastraea faviaformis,"(Veron, 2000)",718746,Dipsastraea faviaformis
+718748,Dipsastraea favus,"(Forskål, 1775)",718746,Dipsastraea favus
+758239,Dipsastraea helianthoides,"(Wells, 1954)",718746,Dipsastraea helianthoides
+758224,Dipsastraea lacuna,"(Veron, Turak & DeVantier, 2000)",718746,Dipsastraea lacuna
+762754,Dipsastraea laddi,"(Wells, 1954)",718746,Dipsastraea laddi
+758235,Dipsastraea laxa,"(Klunzinger, 1879)",718746,Dipsastraea laxa
+758225,Dipsastraea lizardensis,"(Veron, Pichon & Wijsman-Best, 1977)",718746,Dipsastraea lizardensis
+758236,Dipsastraea maritima,"(Nemenzo, 1971)",718746,Dipsastraea maritima
+758226,Dipsastraea marshae,"(Veron, 2000)",718746,Dipsastraea marshae
+758240,Dipsastraea matthaii,"(Vaughan, 1918)",718746,Dipsastraea matthaii
+1383063,Dipsastraea mirabilis,"(Yabe & Sugiyama, 1941)",718746,Dipsastraea mirabilis
+1263726,Dipsastraea modesta,"(Nemenzo, 1971)",718746,Dipsastraea modesta
+758233,Dipsastraea pallida,"(Dana, 1846)",718746,Dipsastraea pallida
+758229,Dipsastraea rosaria,"(Veron, 2000)",718746,Dipsastraea rosaria
+758237,Dipsastraea rotumana,"(Gardiner, 1899)",718746,Dipsastraea rotumana
+758219,Dipsastraea speciosa,"(Dana, 1846)",718746,Dipsastraea speciosa
+758228,Dipsastraea truncata,"(Veron, 2000)",718746,Dipsastraea truncata
+758232,Dipsastraea veroni,"(Moll & Best, 1984)",718746,Dipsastraea veroni
+758227,Dipsastraea vietnamensis,"(Veron, 2000)",718746,Dipsastraea vietnamensis
+818853,Dipsastraea wisseli,"(Scheer & Pillai, 1983)",718746,Dipsastraea wisseli
+288919,Cyphastrea agassizi,"(Vaughan, 1907)",206488,Cyphastrea agassizi
+207415,Cyphastrea chalcidicum,"(Forskål, 1775)",206488,Cyphastrea chalcidicum
+288920,Cyphastrea decadia,"Moll & Best, 1984",206488,Cyphastrea decadia
+288921,Cyphastrea hexasepta,"Veron, Turak & DeVantier, 2000",206488,Cyphastrea hexasepta
+288922,Cyphastrea japonica,"Yabe & Sugiyama, 1932",206488,Cyphastrea japonica
+843628,Cyphastrea kausti,"Bouwmeester & Benzoni, 2015",206488,Cyphastrea kausti
+990872,Cyphastrea magna,"Benzoni & Arrigoni, 2017",206488,Cyphastrea magna
+207416,Cyphastrea microphthalma,"(Lamarck, 1816)",206488,Cyphastrea microphthalma
+288923,Cyphastrea ocellina,"(Dana, 1846)",206488,Cyphastrea ocellina
+987119,Cyphastrea salae,"Baird, Hoogenboom & Huang, 2017",206488,Cyphastrea salae
+207413,Cyphastrea serailia,"(Forskål, 1775)",206488,Cyphastrea serailia
+847439,Cyphastrea zhongjianensis,"Zou, 1980",206488,Cyphastrea zhongjianensis
+762427,Coelastrea aspera,"(Verrill, 1866)",762425,Coelastrea aspera
+1548441,Coelastrea incrustans,"(Duncan, 1886)",762425,Coelastrea incrustans
+762428,Coelastrea palauensis,"(Yabe & Sugiyama, 1936)",762425,Coelastrea palauensis
+762426,Coelastrea tenuis,"Verrill, 1866",762425,Coelastrea tenuis
+289576,Caulastraea echinulata,"(Milne Edwards & Haime, 1849)",267299,Caulastraea echinulata
+289577,Caulastraea furcata,"Dana, 1846",267299,Caulastraea furcata
+207618,Catalaphyllia jardinei,"(Saville-Kent, 1893)",206684,Catalaphyllia jardinei
+289527,Boninastrea boninensis,"Yabe & Sugiyama, 1935",267271,Boninastrea boninensis
+289487,Australogyra zelli,"(Veron, Pichon & Best, 1977)",267249,Australogyra zelli
+762420,Astrea annuligera,"Milne Edwards & Haime, 1849",517592,Astrea annuligera
+762421,Astrea curta,"(Dana, 1846)",517592,Astrea curta
+762422,Astrea devantieri,"(Veron, 2000)",517592,Astrea devantieri
+762418,Astrea rotulosa,"(Ellis & Solander, 1786)",517592,Astrea rotulosa
+762424,Astraeosmilia connata,"Ortmann, 1892",762423,Astraeosmilia connata
+1487790,Astraeosmilia curvata,"(Wijsman-Best, 1972)",762423,Astraeosmilia curvata
+1487798,Astraeosmilia maxima,"(Veron, Pichon & Wijsman-Best, 1977)",762423,Astraeosmilia maxima
+1487797,Astraeosmilia tumida,"(Matthai, 1928)",762423,Astraeosmilia tumida
+430665,Meandrina brasiliensis,"(Milne Edwards & Haime, 1848)",206740,Meandrina brasiliensis
+1595331,Meandrina danai,"(Milne Edwards & Haime, 1848)",206740,Meandrina danai
+742401,Meandrina jacksoni,"Weil & Pinzón, 2011",206740,Meandrina jacksoni
+289232,Meandrina meandrites,"(Linnaeus, 1758)",206740,Meandrina meandrites
+289939,Eusmilia fastigiata,"(Pallas, 1766)",267427,Eusmilia fastigiata
+289807,Dichocoenia stokesii,"(Milne Edwards & Haime, 1849)",267382,Dichocoenia stokesii
+418865,Dendrogyra cylindrus,"(Ehrenberg, 1834)",267374,Dendrogyra cylindrus
+765354,Madrepora astroites,"Forskål, 1775",135123,Madrepora astroites
+287094,Madrepora minutiseptum,"Cairns & Zibrowius, 1997",135123,Madrepora minutiseptum
+135209,Madrepora oculata,"Linnaeus, 1758",135123,Madrepora oculata
+1723758,Madrepora piresae,"Kitahara, Capel & Zilberberg, 2024",135123,Madrepora piresae
+287095,Madrepora porcellana,"(Moseley, 1880)",135123,Madrepora porcellana
+766583,Sclerophyllia margariticola,"Klunzinger, 1879",766582,Sclerophyllia margariticola
+834701,Sclerophyllia maxima,"(Sheppard & Salm, 1988)",766582,Sclerophyllia maxima
+1349602,Paraechinophyllia variabilis,"Arrigoni, Benzoni & Stolarski, 2019",1349601,Paraechinophyllia variabilis
+288350,Oxypora convoluta,"Veron, 2000",205536,Oxypora convoluta
+288351,Oxypora crassispinosa,"Nemenzo, 1979",205536,Oxypora crassispinosa
+1349604,Oxypora echinata,"(Saville Kent, 1871)",205536,Oxypora echinata
+288352,Oxypora egyptensis,"Veron, 2000",205536,Oxypora egyptensis
+207374,Oxypora lacera,"(Verrill, 1864)",205536,Oxypora lacera
+290380,Moseleya latistellata,"Quelch, 1884",267601,Moseleya latistellata
+578144,Micromussa amakusensis,"(Veron, 1990)",267590,Micromussa amakusensis
+886932,Micromussa indiana,"Benzoni & Arrigoni, 2016",267590,Micromussa indiana
+886929,Micromussa lordhowensis,"(Veron & Pichon, 1982)",267590,Micromussa lordhowensis
+886930,Micromussa multipunctata,"(Hodgson, 1985)",267590,Micromussa multipunctata
+886933,Micromussa pacifica,"Benzoni & Arrigoni, 2016",267590,Micromussa pacifica
+888165,Micromussa regularis,"(Veron, 2000)",267590,Micromussa regularis
+888135,Lobophyllia agaricia,"(Milne Edwards & Haime, 1849)",205310,Lobophyllia agaricia
+207391,Lobophyllia corymbosa,"(Forskål, 1775)",205310,Lobophyllia corymbosa
+207393,Lobophyllia costata,"(Dana, 1846)",205310,Lobophyllia costata
+763791,Lobophyllia dentata,"Veron, 2000",205310,Lobophyllia dentata
+207389,Lobophyllia diminuta,"Veron, 1985",205310,Lobophyllia diminuta
+888142,Lobophyllia erythraea,"(Klunzinger, 1879)",205310,Lobophyllia erythraea
+288103,Lobophyllia flabelliformis,"Veron, 2000",205310,Lobophyllia flabelliformis
+1750164,Lobophyllia grandis,"Milne Edwards & Haime, 1849",205310,Lobophyllia grandis
+888143,Lobophyllia hassi,"(Pillai & Scheer, 1976)",205310,Lobophyllia hassi
+207390,Lobophyllia hataii,"Yabe, Sugiyama & Eguchi, 1936",205310,Lobophyllia hataii
+207392,Lobophyllia hemprichii,"(Ehrenberg, 1834)",205310,Lobophyllia hemprichii
+888146,Lobophyllia ishigakiensis,"(Veron, 1990)",205310,Lobophyllia ishigakiensis
+888141,Lobophyllia radians,"(Milne Edwards & Haime, 1849)",205310,Lobophyllia radians
+888140,Lobophyllia recta,"(Dana, 1846)",205310,Lobophyllia recta
+288104,Lobophyllia robusta,"Yabe & Sugiyama, 1936",205310,Lobophyllia robusta
+888123,Lobophyllia rowleyensis,"(Veron, 1985)",205310,Lobophyllia rowleyensis
+763793,Lobophyllia serrata,"Veron, 2000",205310,Lobophyllia serrata
+888144,Lobophyllia sinuosa,"(Quoy & Gaimard, 1833)",205310,Lobophyllia sinuosa
+888145,Lobophyllia valenciennesii,"(Milne Edwards & Haime, 1849)",205310,Lobophyllia valenciennesii
+888126,Lobophyllia vitiensis,"(Brüggemann, 1877)",205310,Lobophyllia vitiensis
+550314,Homophyllia australis,"(Milne Edwards & Haime, 1848)",509201,Homophyllia australis
+886931,Homophyllia bowerbanki,"(Milne Edwards & Haime, 1857)",509201,Homophyllia bowerbanki
+207370,Echinophyllia aspera,"(Ellis & Solander, 1786)",204799,Echinophyllia aspera
+884585,Echinophyllia bulbosa,"Arrigoni, Benzoni & Berumen, 2016",204799,Echinophyllia bulbosa
+287971,Echinophyllia costata,"Fenner & Veron, 2000",204799,Echinophyllia costata
+287973,Echinophyllia echinoporoides,"Veron & Pichon, 1980",204799,Echinophyllia echinoporoides
+884586,Echinophyllia galli,"Benzoni & Arrigoni, 2016",204799,Echinophyllia galli
+1349603,Echinophyllia glabra,"(Nemenzo, 1959)",204799,Echinophyllia glabra
+867957,Echinophyllia hirsuta,"Nemenzo, 1979",204799,Echinophyllia hirsuta
+207369,Echinophyllia orpheensis,"Veron & Pichon, 1980",204799,Echinophyllia orpheensis
+287976,Echinophyllia patula,"(Hodgson & Ross, 1982)",204799,Echinophyllia patula
+287977,Echinophyllia pectinata,"Veron, 2000",204799,Echinophyllia pectinata
+736885,Echinophyllia tarae,"Benzoni, 2013",204799,Echinophyllia tarae
+289877,Echinomorpha nishihirai,"(Veron, 1990)",267403,Echinomorpha nishihirai
+287961,Cynarina lacrymalis,"(Milne Edwards & Haime, 1849)",204646,Cynarina lacrymalis
+739761,Cynarina macassarensis,"(Best & Hoeksema, 1987)",204646,Cynarina macassarensis
+886935,Australophyllia wilsoni,"(Veron, 1985)",886934,Australophyllia wilsoni
+289315,Acanthophyllia deshayesiana,"(Michelin, 1850)",267187,Acanthophyllia deshayesiana
+430639,Acanthastrea brevis,"Milne Edwards & Haime, 1849",206405,Acanthastrea brevis
+207384,Acanthastrea echinata,"(Dana, 1846)",206405,Acanthastrea echinata
+288878,Acanthastrea hemprichii,"(Ehrenberg, 1834)",206405,Acanthastrea hemprichii
+288882,Acanthastrea minuta,"Moll & Best, 1984",206405,Acanthastrea minuta
+888170,Acanthastrea pachysepta,"(Chevalier, 1975)",206405,Acanthastrea pachysepta
+766904,Acanthastrea rotundoflora,"Chevalier, 1975",206405,Acanthastrea rotundoflora
+288885,Acanthastrea subechinata,"Veron, 2000",206405,Acanthastrea subechinata
+287821,Leptastrea aequalis,"Veron, 2000",204278,Leptastrea aequalis
+287822,Leptastrea bewickensis,"Veron, Pichon & Best, 1977",204278,Leptastrea bewickensis
+207476,Leptastrea bottae,"(Milne Edwards & Haime, 1849)",204278,Leptastrea bottae
+1430741,Leptastrea gibbosa,"Benzoni & Arrigoni, 2020",204278,Leptastrea gibbosa
+207471,Leptastrea inaequalis,"Klunzinger, 1879",204278,Leptastrea inaequalis
+1430742,Leptastrea magaloni,"Benzoni & Arrigoni, 2020",204278,Leptastrea magaloni
+207470,Leptastrea purpurea,"(Dana, 1846)",204278,Leptastrea purpurea
+207474,Leptastrea transversa,"Klunzinger, 1879",204278,Leptastrea transversa
+291138,Stolarskicyathus pocilliformis,"Cairns, 2004",267870,Stolarskicyathus pocilliformis
+1542880,Gardineria alloiteaui,"Kitahara & Cairns, 2021",172997,Gardineria alloiteaui
+287443,Gardineria hawaiiensis,"Vaughan, 1907",172997,Gardineria hawaiiensis
+287444,Gardineria minor,"Wells, 1973",172997,Gardineria minor
+287445,Gardineria paradoxa,"(Pourtalès, 1868)",172997,Gardineria paradoxa
+287446,Gardineria philippinensis,"Cairns, 1989",172997,Gardineria philippinensis
+287447,Gardineria simplex,"(Pourtalès, 1878)",172997,Gardineria simplex
+291309,Zoopilus echinatus,"Dana, 1846",267954,Zoopilus echinatus
+994375,Sinuorota hexagonalis,"(Milne Edwards & Haime, 1848)",994374,Sinuorota hexagonalis
+716437,Sandalolitha boucheti,"Hoeksema, 2012",267823,Sandalolitha boucheti
+291009,Sandalolitha dentata,"Quelch, 1884",267823,Sandalolitha dentata
+291010,Sandalolitha robusta,"(Quelch, 1886)",267823,Sandalolitha robusta
+289231,Polyphyllia novaehiberniae,"(Lesson, 1831)",206736,Polyphyllia novaehiberniae
+211418,Polyphyllia talpina,"(Lamarck, 1801)",206736,Polyphyllia talpina
+207364,Podabacia crustacea,"(Pallas, 1766)",206541,Podabacia crustacea
+472930,Podabacia kunzmanni,"Hoeksema, 2009",206541,Podabacia kunzmanni
+289170,Podabacia lankaensis,"Veron, 2000",206541,Podabacia lankaensis
+289171,Podabacia motuporensis,"Veron, 1990",206541,Podabacia motuporensis
+289172,Podabacia sinai,"Veron, 2000",206541,Podabacia sinai
+717135,Pleuractis alta,"(Nemenzo, 1983)",716543,Pleuractis alta
+716549,Pleuractis granulosa,"(Klunzinger, 1879)",716543,Pleuractis granulosa
+716550,Pleuractis gravis,"(Nemenzo, 1955)",716543,Pleuractis gravis
+716545,Pleuractis moluccensis,"(Van der Horst, 1919)",716543,Pleuractis moluccensis
+716547,Pleuractis paumotensis,"(Stutchbury, 1833)",716543,Pleuractis paumotensis
+716548,Pleuractis seychellensis,"(Hoeksema, 1993)",716543,Pleuractis seychellensis
+716544,Pleuractis taiwanensis,"(Hoeksema & Dai, 1991)",716543,Pleuractis taiwanensis
+716542,Lobactis scutaria,"(Lamarck, 1801)",716541,Lobactis scutaria
+716645,Lithophyllon concinna,"(Verrill, 1864)",267560,Lithophyllon concinna
+290308,Lithophyllon ranjithi,"Ditlev, 2003",267560,Lithophyllon ranjithi
+716653,Lithophyllon repanda,"(Dana, 1846)",267560,Lithophyllon repanda
+716611,Lithophyllon scabra,"(Döderlein, 1901)",267560,Lithophyllon scabra
+716610,Lithophyllon spinifer,"(Claereboudt & Hoeksema, 1987)",267560,Lithophyllon spinifer
+290309,Lithophyllon undulatum,"Rehberg, 1892",267560,Lithophyllon undulatum
+207363,Herpolitha limax,"(Esper, 1792)",205695,Herpolitha limax
+207362,Heliofungia actiniformis,"(Quoy & Gaimard, 1833)",206539,Heliofungia actiniformis
+716357,Heliofungia fralinae,"(Nemenzo, 1955)",206539,Heliofungia fralinae
+287855,Halomitra clavator,"Hoeksema, 1989",204387,Halomitra clavator
+207361,Halomitra pileus,"(Linnaeus, 1758)",204387,Halomitra pileus
+207350,Fungia fungites,"(Linnaeus, 1758)",206375,Fungia fungites
+288855,Fungia puishani,"Veron & DeVantier, 2000",206375,Fungia puishani
+716608,Danafungia horrida,"(Dana, 1846)",716571,Danafungia horrida
+716609,Danafungia scruposa,"(Klunzinger, 1879)",716571,Danafungia scruposa
+746723,Cycloseris boschmai,"Hoeksema, 2014",204552,Cycloseris boschmai
+207325,Cycloseris costulata,"(Ortmann, 1889)",204552,Cycloseris costulata
+716444,Cycloseris curvata,"(Hoeksema, 1989)",204552,Cycloseris curvata
+207323,Cycloseris cyclolites,"(Lamarck, 1815)",204552,Cycloseris cyclolites
+717588,Cycloseris densicolumellus,"Latypov, 2014",204552,Cycloseris densicolumellus
+207326,Cycloseris distorta,"(Michelin, 1842)",204552,Cycloseris distorta
+716292,Cycloseris explanulata,"(van der Horst, 1922)",204552,Cycloseris explanulata
+716448,Cycloseris fragilis,"(Alcock, 1893)",204552,Cycloseris fragilis
+716299,Cycloseris mokai,"(Hoeksema, 1989)",204552,Cycloseris mokai
+716552,Cycloseris sinensis,"Milne Edwards & Haime, 1851",204552,Cycloseris sinensis
+207328,Cycloseris somervillei,"(Gardiner, 1909)",204552,Cycloseris somervillei
+207324,Cycloseris tenuis,"(Dana, 1846)",204552,Cycloseris tenuis
+207327,Cycloseris vaughani,"(Boschma, 1923)",204552,Cycloseris vaughani
+716291,Cycloseris wellsi,"(Veron & Pichon, 1980)",204552,Cycloseris wellsi
+288874,Ctenactis albitentaculata,"Hoeksema, 1989",206403,Ctenactis albitentaculata
+288875,Ctenactis crassa,"(Dana, 1846)",206403,Ctenactis crassa
+216132,Ctenactis echinata,"(Pallas, 1766)",206403,Ctenactis echinata
+289568,Cantharellus doederleini,"(von Marenzeller, 1907)",267295,Cantharellus doederleini
+289569,Cantharellus jebbi,"Hoeksema, 1993",267295,Cantharellus jebbi
+289570,Cantharellus noumeae,"Hoeksema & Best, 1984",267295,Cantharellus noumeae
+287852,Scolymia cubensis,"(Milne Edwards & Haime, 1848)",204384,Scolymia cubensis
+287853,Scolymia lacera,"(Pallas, 1766)",204384,Scolymia lacera
+287854,Scolymia wellsii,"Laborel, 1967",204384,Scolymia wellsii
+290424,Mycetophyllia aliciae,"Wells, 1973",267606,Mycetophyllia aliciae
+290425,Mycetophyllia danaana,"Milne Edwards & Haime, 1849",267606,Mycetophyllia danaana
+290426,Mycetophyllia ferox,"Wells, 1973",267606,Mycetophyllia ferox
+290427,Mycetophyllia lamarckiana,"Milne Edwards & Haime, 1849",267606,Mycetophyllia lamarckiana
+290428,Mycetophyllia reesi,"Wells, 1973",267606,Mycetophyllia reesi
+216135,Mussa angulosa,"(Pallas, 1766)",206306,Mussa angulosa
+287850,Isophyllia rigida,"(Dana, 1846)",204354,Isophyllia rigida
+216134,Isophyllia sinuosa,"(Ellis & Solander, 1786)",204354,Isophyllia sinuosa
+828326,Pseudodiploria clivosa,"(Ellis & Solander, 1786)",718588,Pseudodiploria clivosa
+718718,Pseudodiploria strigosa,"(Dana, 1846)",718588,Pseudodiploria strigosa
+290421,Mussismilia braziliensis,"(Verrill, 1868)",267605,Mussismilia braziliensis
+290422,Mussismilia harttii,"(Verrill, 1868)",267605,Mussismilia harttii
+290423,Mussismilia hispida,"(Verrill, 1901)",267605,Mussismilia hispida
+1344208,Mussismilia leptophylla,"(Verrill, 1868)",267605,Mussismilia leptophylla
+290327,Manicina areolata,"(Linnaeus, 1758)",267573,Manicina areolata
+207432,Favia fragum,"(Esper, 1793)",718691,Favia fragum
+288071,Favia gravida,"Verrill, 1868",718691,Favia gravida
+289826,Diploria labyrinthiformis,"(Linnaeus, 1758)",267392,Diploria labyrinthiformis
+289696,Colpophyllia breviserialis,"Milne Edwards & Haime, 1849",267334,Colpophyllia breviserialis
+289697,Colpophyllia natans,"(Houttuyn, 1772)",267334,Colpophyllia natans
+207417,Diploastrea heliopora,"(Lamarck, 1816)",204221,Diploastrea heliopora
+1593939,Deltocyathus agassizii,"Pourtalès, 1867",135092,Deltocyathus agassizii
+286790,Deltocyathus andamanicus,"Alcock, 1898",135092,Deltocyathus andamanicus
+286791,Deltocyathus calcar,"Pourtalès, 1874",135092,Deltocyathus calcar
+286792,Deltocyathus cameratus,"Cairns, 1999",135092,Deltocyathus cameratus
+286793,Deltocyathus corrugatus,"Cairns, 1999",135092,Deltocyathus corrugatus
+286794,Deltocyathus crassiseptum,"Cairns, 1999",135092,Deltocyathus crassiseptum
+135155,Deltocyathus eccentricus,"Cairns, 1979",135092,Deltocyathus eccentricus
+286795,Deltocyathus halianthus,"(Lindström, 1877)",135092,Deltocyathus halianthus
+286796,Deltocyathus heteroclitus,"Wells, 1984",135092,Deltocyathus heteroclitus
+508945,Deltocyathus inusitatus,"Kitahara & Cairns, 2009",135092,Deltocyathus inusitatus
+135156,Deltocyathus italicus,"(Michelotti, 1838)",135092,Deltocyathus italicus
+135157,Deltocyathus moseleyi,"Cairns, 1979",135092,Deltocyathus moseleyi
+286798,Deltocyathus murrayi,"Gardiner & Waugh, 1938",135092,Deltocyathus murrayi
+286799,Deltocyathus nascornatus,"(Gardiner & Waugh, 1938)",135092,Deltocyathus nascornatus
+286800,Deltocyathus ornatus,"Gardiner, 1899",135092,Deltocyathus ornatus
+286801,Deltocyathus parvulus,"Keller, 1982",135092,Deltocyathus parvulus
+1543497,Deltocyathus perexiguus,"Kitahara & Cairns, 2021",135092,Deltocyathus perexiguus
+286802,Deltocyathus philippinensis,"Cairns & Zibrowius, 1997",135092,Deltocyathus philippinensis
+286803,Deltocyathus pourtalesi,"Cairns, 1979",135092,Deltocyathus pourtalesi
+286804,Deltocyathus rotulus,"(Alcock, 1898)",135092,Deltocyathus rotulus
+286805,Deltocyathus sarsi,"(Gardiner & Waugh, 1938)",135092,Deltocyathus sarsi
+286806,Deltocyathus stella,"Cairns & Zibrowius, 1997",135092,Deltocyathus stella
+286807,Deltocyathus suluensis,"Alcock, 1902",135092,Deltocyathus suluensis
+286808,Deltocyathus taiwanicus,"Hu, 1987",135092,Deltocyathus taiwanicus
+286809,Deltocyathus varians,"Gardiner & Waugh, 1938",135092,Deltocyathus varians
+1848605,Deltocyathus zoemetallicus,"Santodomingo, Bribiesca-Contreras & Kitahara, 2025",135092,Deltocyathus zoemetallicus
+207258,Horastrea indica,"Pichon, 1971",204933,Horastrea indica
+216131,Craterastrea levis,"Head, 1983",204775,Craterastrea levis
+287937,Coscinaraea crassa,"Veron & Pichon, 1980",204591,Coscinaraea crassa
+287940,Coscinaraea hahazimaensis,"Yabe & Sugiyama, 1936",204591,Coscinaraea hahazimaensis
+287941,Coscinaraea marshae,"Wells, 1962",204591,Coscinaraea marshae
+287942,Coscinaraea mcneilli,"Wells, 1962",204591,Coscinaraea mcneilli
+207255,Coscinaraea monile,"(Forskål, 1775)",204591,Coscinaraea monile
+207518,Anomastraea irregularis,"von Marenzeller, 1901",205949,Anomastraea irregularis
+286778,Cladocora arbuscula,"(Le Sueur, 1820)",135087,Cladocora arbuscula
+135146,Cladocora caespitosa,"(Linnaeus, 1767)",135087,Cladocora caespitosa
+135147,Cladocora debilis,"Milne Edwards & Haime, 1849",135087,Cladocora debilis
+1726125,Cladocora fissipara,"(Duncan, 1876)",135087,Cladocora fissipara
+286779,Cladocora pacifica,"Cairns, 1991",135087,Cladocora pacifica
+1510363,Trochocyathus circularis,"Cairns, 2021",135105,Trochocyathus circularis
+286870,Trochocyathus (Trochocyathus) aithoseptatus,"Cairns, 1984",504007,Trochocyathus (Trochocyathus) aithoseptatus
+286871,Trochocyathus (Trochocyathus) apertus,"Cairns & Zibrowius, 1997",504007,Trochocyathus (Trochocyathus) apertus
+1543678,Trochocyathus (Trochocyathus) boucheti,"Kitahara & Cairns, 2021",504007,Trochocyathus (Trochocyathus) boucheti
+286873,Trochocyathus (Trochocyathus) burchae,"(Cairns, 1984)",504007,Trochocyathus (Trochocyathus) burchae
+286874,Trochocyathus (Trochocyathus) caryophylloides,"Alcock, 1902",504007,Trochocyathus (Trochocyathus) caryophylloides
+286875,Trochocyathus (Trochocyathus) cepulla,"Cairns, 1995",504007,Trochocyathus (Trochocyathus) cepulla
+286876,Trochocyathus (Trochocyathus) cooperi,"(Gardiner, 1905)",504007,Trochocyathus (Trochocyathus) cooperi
+286877,Trochocyathus (Trochocyathus) decamera,"Cairns, 1994",504007,Trochocyathus (Trochocyathus) decamera
+286878,Trochocyathus (Trochocyathus) discus,"Cairns & Zibrowius, 1997",504007,Trochocyathus (Trochocyathus) discus
+286879,Trochocyathus (Trochocyathus) efateensis,"Cairns, 1999",504007,Trochocyathus (Trochocyathus) efateensis
+286880,Trochocyathus (Trochocyathus) fasciatus,"Cairns, 1979",504007,Trochocyathus (Trochocyathus) fasciatus
+286881,Trochocyathus (Trochocyathus) fossulus,"Cairns, 1979",504007,Trochocyathus (Trochocyathus) fossulus
+286882,Trochocyathus (Trochocyathus) gardineri,"(Vaughan, 1907)",504007,Trochocyathus (Trochocyathus) gardineri
+286883,Trochocyathus (Trochocyathus) gordoni,"Cairns, 1995",504007,Trochocyathus (Trochocyathus) gordoni
+286885,Trochocyathus (Trochocyathus) japonicus,"Eguchi, 1968",504007,Trochocyathus (Trochocyathus) japonicus
+1543682,Trochocyathus (Trochocyathus) kompsos,"Kitahara & Cairns, 2021",504007,Trochocyathus (Trochocyathus) kompsos
+286886,Trochocyathus (Trochocyathus) laboreli,"Cairns, 2000",504007,Trochocyathus (Trochocyathus) laboreli
+286888,Trochocyathus (Trochocyathus) maculatus,"Cairns, 1995",504007,Trochocyathus (Trochocyathus) maculatus
+286889,Trochocyathus (Trochocyathus) mauiensis,"(Vaughan, 1907)",504007,Trochocyathus (Trochocyathus) mauiensis
+216151,Trochocyathus (Trochocyathus) oahensis,"Vaughan, 1907",504007,Trochocyathus (Trochocyathus) oahensis
+286890,Trochocyathus (Trochocyathus) patelliformis,"Cairns, 1999",504007,Trochocyathus (Trochocyathus) patelliformis
+286891,Trochocyathus (Trochocyathus) philippinensis,"Semper, 1872",504007,Trochocyathus (Trochocyathus) philippinensis
+286892,Trochocyathus (Trochocyathus) porphyreus,"(Alcock, 1893)",504007,Trochocyathus (Trochocyathus) porphyreus
+286893,Trochocyathus (Trochocyathus) rawsonii,"Pourtalès, 1874",504007,Trochocyathus (Trochocyathus) rawsonii
+286894,Trochocyathus (Trochocyathus) rhombocolumna,"Alcock, 1902",504007,Trochocyathus (Trochocyathus) rhombocolumna
+286895,Trochocyathus (Trochocyathus) semperi,"Cairns & Zibrowius, 1997",504007,Trochocyathus (Trochocyathus) semperi
+135176,Trochocyathus (Trochocyathus) spinosocostatus,"Zibrowius, 1980",504007,Trochocyathus (Trochocyathus) spinosocostatus
+286896,Trochocyathus (Trochocyathus) vasiformis,"Bourne, 1903",504007,Trochocyathus (Trochocyathus) vasiformis
+286872,Trochocyathus (Aplocyathus) brevispina,"Cairns & Zibrowius, 1997",504008,Trochocyathus (Aplocyathus) brevispina
+286884,Trochocyathus (Aplocyathus) hastatus,"Bourne, 1903",504008,Trochocyathus (Aplocyathus) hastatus
+286887,Trochocyathus (Aplocyathus) longispina,"Cairns & Zibrowius, 1997",504008,Trochocyathus (Aplocyathus) longispina
+1543674,Tethocyathus coactilis,"Kitahara & Cairns, 2021",135103,Tethocyathus coactilis
+286861,Tethocyathus cylindraceus,"(Pourtalès, 1868)",135103,Tethocyathus cylindraceus
+286862,Tethocyathus endesa,"Cairns, Häussermann & Försterra, 2005",135103,Tethocyathus endesa
+1543676,Tethocyathus irrugatus,"Kitahara & Cairns, 2021",135103,Tethocyathus irrugatus
+286863,Tethocyathus minor,"(Gardiner, 1899)",135103,Tethocyathus minor
+286864,Tethocyathus prahli,"Lattig & Cairns, 2000",135103,Tethocyathus prahli
+286865,Tethocyathus recurvatus,"(Pourtalès, 1878)",135103,Tethocyathus recurvatus
+135173,Tethocyathus variabilis,"Cairns, 1979",135103,Tethocyathus variabilis
+286866,Tethocyathus virgatus,"(Alcock, 1902)",135103,Tethocyathus virgatus
+291157,Sympodangia albatrossi,"Cairns & Zibrowius, 1997",267878,Sympodangia albatrossi
+736240,Solenosmilia australis,"Cairns & Polonio, 2013",135101,Solenosmilia australis
+135168,Solenosmilia variabilis,"Duncan, 1873",135101,Solenosmilia variabilis
+291032,Sclerhelia hirtella,"(Pallas, 1766)",267831,Sclerhelia hirtella
+290972,Rhizosmilia elata,"Cairns & Zibrowius, 1997",267805,Rhizosmilia elata
+290973,Rhizosmilia gerdae,"Cairns, 1978",267805,Rhizosmilia gerdae
+290974,Rhizosmilia maculata,"(Pourtalès, 1874)",267805,Rhizosmilia maculata
+290975,Rhizosmilia multipalifera,"Cairns, 1998",267805,Rhizosmilia multipalifera
+290976,Rhizosmilia robusta,"Cairns & Keller, 1993",267805,Rhizosmilia robusta
+290977,Rhizosmilia sagamiensis,"(Eguchi, 1968)",267805,Rhizosmilia sagamiensis
+873116,Rhizosmilia valida,"(Marenzeller, 1907)",267805,Rhizosmilia valida
+135167,Premocyathus cornuformis,"(Pourtalès, 1868)",135100,Premocyathus cornuformis
+286850,Premocyathus dentiformis,"(Alcock, 1902)",135100,Premocyathus dentiformis
+135166,Pourtalosmilia anthophyllites,"(Ellis & Solander, 1786)",135099,Pourtalosmilia anthophyllites
+286849,Pourtalosmilia conferta,"Cairns, 1977",135099,Pourtalosmilia conferta
+286833,Polycyathus andamanensis,"Alcock, 1893",135098,Polycyathus andamanensis
+286834,Polycyathus atlanticus,"Duncan, 1876",135098,Polycyathus atlanticus
+709418,Polycyathus chaishanensis,"Lin, Kitahara, Tachikawa, Keshavmurthy & Chen, 2012",135098,Polycyathus chaishanensis
+1543700,Polycyathus crosnieri,"Kitahara & Cairns, 2021",135098,Polycyathus crosnieri
+286835,Polycyathus difficilis,"Duncan, 1889",135098,Polycyathus difficilis
+286836,Polycyathus fulvus,"Wijsman-Best, 1970",135098,Polycyathus fulvus
+286837,Polycyathus furanaensis,"Verheij & Best, 1987",135098,Polycyathus furanaensis
+216148,Polycyathus fuscomarginatus,"(Klunzinger, 1879)",135098,Polycyathus fuscomarginatus
+286838,Polycyathus hodgsoni,"Verheij & Best, 1987",135098,Polycyathus hodgsoni
+286839,Polycyathus hondaensis,"(Durham & Barnard, 1952)",135098,Polycyathus hondaensis
+286840,Polycyathus isabela,"Wells, 1982",135098,Polycyathus isabela
+286841,Polycyathus marigondoni,"Verheij & Best, 1987",135098,Polycyathus marigondoni
+286842,Polycyathus mayae,"Cairns, 2000",135098,Polycyathus mayae
+135165,Polycyathus muellerae,"(Abel, 1959)",135098,Polycyathus muellerae
+286843,Polycyathus norfolkensis,"Cairns, 1995",135098,Polycyathus norfolkensis
+286844,Polycyathus octuplus,"Cairns, 1999",135098,Polycyathus octuplus
+286845,Polycyathus palifera,"(Verrill, 1870)",135098,Polycyathus palifera
+286846,Polycyathus persicus,"(Duncan, 1876)",135098,Polycyathus persicus
+286847,Polycyathus senegalensis,"Chevalier, 1966",135098,Polycyathus senegalensis
+286848,Polycyathus verrilli,"Duncan, 1889",135098,Polycyathus verrilli
+346430,Phyllangia americana,"Milne Edwards & Haime, 1849",135097,Phyllangia americana
+287741,Phyllangia consagensis,"(Durham & Barnard, 1952)",135097,Phyllangia consagensis
+287742,Phyllangia dispersa,"Verrill, 1864",135097,Phyllangia dispersa
+287743,Phyllangia echinosepes,"Ogawa, Takahashi & Sakai, 1997",135097,Phyllangia echinosepes
+287744,Phyllangia granulata,"Koch, 1886",135097,Phyllangia granulata
+287745,Phyllangia hayamaensis,"(Eguchi, 1968)",135097,Phyllangia hayamaensis
+287746,Phyllangia papuensis,"Studer, 1878",135097,Phyllangia papuensis
+287747,Phyllangia pequegnatae,"Cairns, 2000",135097,Phyllangia pequegnatae
+290728,Phacelocyathus flos,"(Pourtalès, 1878)",267727,Phacelocyathus flos
+286812,Paracyathus andersoni,"Duncan, 1889",135096,Paracyathus andersoni
+135162,Paracyathus arcuatus,"Lindström, 1877",135096,Paracyathus arcuatus
+1804195,Paracyathus aurantius,"Hwang, 2025",135096,Paracyathus aurantius
+286813,Paracyathus cavatus,"Alcock, 1893",135096,Paracyathus cavatus
+286814,Paracyathus conceptus,"Gardiner & Waugh, 1938",135096,Paracyathus conceptus
+286815,Paracyathus coronatus,"Duncan, 1876",135096,Paracyathus coronatus
+286816,Paracyathus darwinensis,"Cairns, 2004",135096,Paracyathus darwinensis
+1543691,Paracyathus durhami,"Kitahara & Cairns, 2021",135096,Paracyathus durhami
+286817,Paracyathus ebonensis,"Verrill, 1866",135096,Paracyathus ebonensis
+286818,Paracyathus fulvus,"Alcock, 1893",135096,Paracyathus fulvus
+286819,Paracyathus humilis,"Verrill, 1870",135096,Paracyathus humilis
+346429,Paracyathus indicus,"Duncan, 1889",135096,Paracyathus indicus
+286822,Paracyathus lifuensis,"Gardiner, 1899",135096,Paracyathus lifuensis
+1543697,Paracyathus milleri,"Kitahara & Cairns, 2021",135096,Paracyathus milleri
+286823,Paracyathus molokensis,"Vaughan, 1907",135096,Paracyathus molokensis
+286824,Paracyathus montereyensis,"Durham, 1947",135096,Paracyathus montereyensis
+286825,Paracyathus parvulus,"Gardiner, 1899",135096,Paracyathus parvulus
+504186,Paracyathus persicus,"Duncan, 1876",135096,Paracyathus persicus
+1543699,Paracyathus peysonneli,"Kitahara & Cairns, 2021",135096,Paracyathus peysonneli
+286826,Paracyathus porcellanus,"Verrill, 1866",135096,Paracyathus porcellanus
+286827,Paracyathus profundus,"Duncan, 1889",135096,Paracyathus profundus
+286828,Paracyathus pruinosus,"Alcock, 1902",135096,Paracyathus pruinosus
+135163,Paracyathus pulchellus,"(Philippi, 1842)",135096,Paracyathus pulchellus
+286829,Paracyathus rotundatus,"Semper, 1872",135096,Paracyathus rotundatus
+286830,Paracyathus stearnsii,"Verrill, 1869",135096,Paracyathus stearnsii
+286831,Paracyathus stokesii,"Milne Edwards & Haime, 1848",135096,Paracyathus stokesii
+286832,Paracyathus vittatus,"Dennant, 1906",135096,Paracyathus vittatus
+290632,Paraconotrochus antarcticus,"(Gardiner, 1929)",267677,Paraconotrochus antarcticus
+290633,Paraconotrochus capensis,"(Gardiner, 1905)",267677,Paraconotrochus capensis
+290634,Paraconotrochus zeidleri,"Cairns & Parker, 1992",267677,Paraconotrochus zeidleri
+290563,Oxysmilia corrugata,"Cairns, 1999",267664,Oxysmilia corrugata
+290565,Oxysmilia rotundifolia,"(Milne Edwards & Haime, 1848)",267664,Oxysmilia rotundifolia
+290493,Nomlandia californica,"Durham & Barnard, 1952",267633,Nomlandia californica
+1543672,Multiplexcyathus trochocyathoides,"Kitahara & Cairns, 2021",1543671,Multiplexcyathus trochocyathoides
+1547965,Monohedotrochus capensis,"(Gardiner, 1905)",492268,Monohedotrochus capensis
+492269,Monohedotrochus capitolii,"Kitahara & Cairns, 2005",492268,Monohedotrochus capitolii
+492270,Monohedotrochus circularis,"(Cairns, 1998)",492268,Monohedotrochus circularis
+492272,Monohedotrochus epithecatus,"(Cairns, 1999)",492268,Monohedotrochus epithecatus
+290316,Lochmaeotrochus gardineri,"Cairns, 1999",267565,Lochmaeotrochus gardineri
+290317,Lochmaeotrochus oculeus,"Alcock, 1902",267565,Lochmaeotrochus oculeus
+290264,Labyrinthocyathus delicatus,"(Marenzeller, 1904)",267538,Labyrinthocyathus delicatus
+290265,Labyrinthocyathus facetus,"Cairns, 1979",267538,Labyrinthocyathus facetus
+290266,Labyrinthocyathus langae,"Cairns, 1979",267538,Labyrinthocyathus langae
+290267,Labyrinthocyathus limatulus,"(Squires, 1964)",267538,Labyrinthocyathus limatulus
+290268,Labyrinthocyathus quaylei,"(Durham, 1947)",267538,Labyrinthocyathus quaylei
+135160,Hoplangia durotrix,"Gosse, 1860",135094,Hoplangia durotrix
+216146,Heterocyathus aequicostatus,"Milne Edwards & Haime, 1848",206380,Heterocyathus aequicostatus
+288862,Heterocyathus alternatus,"Verrill, 1866",206380,Heterocyathus alternatus
+509183,Heterocyathus antoniae,"Reyes, Santodomingo & Cairns, 2009",206380,Heterocyathus antoniae
+288863,Heterocyathus hemisphaericus,"Gray, 1849",206380,Heterocyathus hemisphaericus
+288864,Heterocyathus japonicus,"(Verrill, 1866)",206380,Heterocyathus japonicus
+1547964,Heterocyathus monileseptatum,"Filander & Kitahara, 2021",206380,Heterocyathus monileseptatum
+288865,Heterocyathus sulcatus,"(Verrill, 1866)",206380,Heterocyathus sulcatus
+290021,Goniocorella dumosa,"(Alcock, 1902)",267452,Goniocorella dumosa
+1543511,Faustinotrochus neocaledonensis,"Kitahara & Cairns, 2021",1543517,Faustinotrochus neocaledonensis
+1599255,Euafricana wirtzi,"(Ocaña & Brito, 2015)",1599254,Euafricana wirtzi
+1543665,Distolotrochus lozoueti,"Kitahara & Cairns, 2021",1543664,Distolotrochus lozoueti
+135159,Desmophyllum dianthus,"(Esper, 1794)",135093,Desmophyllum dianthus
+1510366,Desmophyllum hourigani,"Cairns, 2021",135093,Desmophyllum hourigani
+1245747,Desmophyllum pertusum,"(Linnaeus, 1758)",135093,Desmophyllum pertusum
+493870,Desmophyllum quinarium,"Tenison-Woods, 1879",135093,Desmophyllum quinarium
+135152,Dasmosmilia lymani,"(Pourtalès, 1871)",135091,Dasmosmilia lymani
+135153,Dasmosmilia variegata,"(Pourtalès, 1871)",135091,Dasmosmilia variegata
+289735,Crispatotrochus cornu,"(Moseley, 1880)",267348,Crispatotrochus cornu
+289736,Crispatotrochus curvatus,"Cairns, 1995",267348,Crispatotrochus curvatus
+289737,Crispatotrochus foxi,"(Durham & Barnard, 1952)",267348,Crispatotrochus foxi
+289738,Crispatotrochus galapagensis,"Cairns, 1991",267348,Crispatotrochus galapagensis
+289739,Crispatotrochus gregarius,"Cairns, 2004",267348,Crispatotrochus gregarius
+289740,Crispatotrochus inornatus,"Tenison-Woods, 1878",267348,Crispatotrochus inornatus
+289741,Crispatotrochus irregularis,"(Cairns, 1982)",267348,Crispatotrochus irregularis
+1508167,Crispatotrochus kondoi,"(Wells, 1977)",267348,Crispatotrochus kondoi
+289742,Crispatotrochus niinoi,"(Yabe & Eguchi, 1942)",267348,Crispatotrochus niinoi
+289743,Crispatotrochus rubescens,"(Moseley, 1880)",267348,Crispatotrochus rubescens
+289744,Crispatotrochus rugosus,"Cairns, 1995",267348,Crispatotrochus rugosus
+504003,Crispatotrochus septumdentatus,"Kitahara & Cairns, 2008",267348,Crispatotrochus septumdentatus
+289745,Crispatotrochus squiresi,"(Cairns, 1979)",267348,Crispatotrochus squiresi
+289746,Crispatotrochus woodsi,"(Wells, 1964)",267348,Crispatotrochus woodsi
+289704,Conotrochus asymmetros,"Cairns, 1999",267338,Conotrochus asymmetros
+289705,Conotrochus brunneus,"(Moseley, 1880)",267338,Conotrochus brunneus
+289700,Confluphyllia juncta,"Cairns & Zibrowius, 1997",267336,Confluphyllia juncta
+135151,Concentrotheca laevigata,"(Pourtalès, 1871)",135090,Concentrotheca laevigata
+286787,Concentrotheca vaughani,"Cairns, 1991",135090,Concentrotheca vaughani
+289691,Colangia immersa,"Pourtalès, 1871",267333,Colangia immersa
+289692,Colangia jamaicaensis,"Cairns, 2000",267333,Colangia jamaicaensis
+289693,Colangia moseleyi,"(Faustino, 1927)",267333,Colangia moseleyi
+289694,Colangia multipalifera,"Cairns, 2000",267333,Colangia multipalifera
+286786,Coenosmilia inordinata,"Cairns, 1984",135089,Coenosmilia inordinata
+135148,Coenocyathus anthophyllites,"Milne Edwards & Haime, 1848",135088,Coenocyathus anthophyllites
+286780,Coenocyathus bowersi,"Vaughan, 1906",135088,Coenocyathus bowersi
+286781,Coenocyathus brooki,"Cairns, 1995",135088,Coenocyathus brooki
+286782,Coenocyathus caribbeana,"Cairns, 2000",135088,Coenocyathus caribbeana
+135149,Coenocyathus cylindricus,"Milne Edwards & Haime, 1848",135088,Coenocyathus cylindricus
+286783,Coenocyathus goreaui,"Wells, 1972",135088,Coenocyathus goreaui
+286784,Coenocyathus humanni,"Cairns, 2000",135088,Coenocyathus humanni
+1543660,Coenocyathus nanus,"Kitahara & Cairns, 2021",135088,Coenocyathus nanus
+286785,Coenocyathus parvulus,"(Cairns, 1979)",135088,Coenocyathus parvulus
+1449897,Coenocyathus sebroecki,"Kitahara, Capel & Migotto, 2020",135088,Coenocyathus sebroecki
+286777,Ceratotrochus franciscana,"Durham & Barnard, 1952",135086,Ceratotrochus franciscana
+411160,Ceratotrochus laxus,"Vaughan, 1907",135086,Ceratotrochus laxus
+135145,Ceratotrochus magnaghii,"Cecchini, 1914",135086,Ceratotrochus magnaghii
+1291198,Ceratotrochus ornatus,"Seguenza, 1864",135086,Ceratotrochus ornatus
+1383305,Caryophyllia anthophyllum,"Lamarck, 1816",135085,Caryophyllia anthophyllum
+578142,Caryophyllia arcuata,"(Milne Edwards & Haime, 1848)",135085,Caryophyllia arcuata
+1361211,Caryophyllia cylindracea,"(Reuss, 1846)",135085,Caryophyllia cylindracea
+1291330,Caryophyllia endothecata,"Duncan, 1882",135085,Caryophyllia endothecata
+286723,Caryophyllia (Caryophyllia) abrupta,"Cairns, 1999",509666,Caryophyllia (Caryophyllia) abrupta
+135133,Caryophyllia (Caryophyllia) abyssorum,"Duncan, 1873",509666,Caryophyllia (Caryophyllia) abyssorum
+286724,Caryophyllia (Caryophyllia) alaskensis,"Vaughan, 1941",509666,Caryophyllia (Caryophyllia) alaskensis
+135134,Caryophyllia (Caryophyllia) alberti,"Zibrowius, 1980",509666,Caryophyllia (Caryophyllia) alberti
+135135,Caryophyllia (Caryophyllia) ambrosia,"Alcock, 1898",509666,Caryophyllia (Caryophyllia) ambrosia
+172992,Caryophyllia (Caryophyllia) antarctica,"Marenzeller, 1904",509666,Caryophyllia (Caryophyllia) antarctica
+286727,Caryophyllia (Caryophyllia) antillarum,"Pourtalès, 1874",509666,Caryophyllia (Caryophyllia) antillarum
+286728,Caryophyllia (Caryophyllia) arnoldi,"Vaughan, 1900",509666,Caryophyllia (Caryophyllia) arnoldi
+503250,Caryophyllia (Caryophyllia) aspera,"Kitahara, Cairns & Miller, 2010",509666,Caryophyllia (Caryophyllia) aspera
+135136,Caryophyllia (Caryophyllia) atlantica,"(Duncan, 1873)",509666,Caryophyllia (Caryophyllia) atlantica
+286729,Caryophyllia (Caryophyllia) balaenacea,"Zibrowius & Gili, 1990",509666,Caryophyllia (Caryophyllia) balaenacea
+286730,Caryophyllia (Caryophyllia) barbadensis,"Cairns, 1979",509666,Caryophyllia (Caryophyllia) barbadensis
+286731,Caryophyllia (Caryophyllia) berteriana,"Duchassaing, 1850",509666,Caryophyllia (Caryophyllia) berteriana
+135137,Caryophyllia (Caryophyllia) calveri,"Duncan, 1873",509666,Caryophyllia (Caryophyllia) calveri
+286733,Caryophyllia (Caryophyllia) cintinculata,"(Alcock, 1898)",509666,Caryophyllia (Caryophyllia) cintinculata
+503251,Caryophyllia (Caryophyllia) concreta,"Kitahara, Cairns & Miller, 2010",509666,Caryophyllia (Caryophyllia) concreta
+509354,Caryophyllia (Caryophyllia) conferta,"Dana, 1846",509666,Caryophyllia (Caryophyllia) conferta
+286734,Caryophyllia (Caryophyllia) cornulum,"Cairns & Zibrowius, 1997",509666,Caryophyllia (Caryophyllia) cornulum
+503248,Caryophyllia (Caryophyllia) corona,"Duchassaing, 1870",509666,Caryophyllia (Caryophyllia) corona
+736237,Caryophyllia (Caryophyllia) coronula,"Cairns & Polonio, 2013",509666,Caryophyllia (Caryophyllia) coronula
+286735,Caryophyllia (Caryophyllia) corrugata,"Cairns, 1979",509666,Caryophyllia (Caryophyllia) corrugata
+286736,Caryophyllia (Caryophyllia) crosnieri,"Cairns & Zibrowius, 1997",509666,Caryophyllia (Caryophyllia) crosnieri
+286737,Caryophyllia (Caryophyllia) crypta,"Cairns, 2000",509666,Caryophyllia (Caryophyllia) crypta
+135138,Caryophyllia (Caryophyllia) cyathus,"(Ellis & Solander, 1786)",509666,Caryophyllia (Caryophyllia) cyathus
+135139,Caryophyllia (Caryophyllia) diomedeae,"Marenzeller, 1904",509666,Caryophyllia (Caryophyllia) diomedeae
+286741,Caryophyllia (Caryophyllia) eltaninae,"Cairns, 1982",509666,Caryophyllia (Caryophyllia) eltaninae
+286742,Caryophyllia (Caryophyllia) ephyala,"Alcock, 1891",509666,Caryophyllia (Caryophyllia) ephyala
+1543637,Caryophyllia (Caryophyllia) fontinalis,"Kitahara & Cairns, 2021",509666,Caryophyllia (Caryophyllia) fontinalis
+135140,Caryophyllia (Caryophyllia) foresti,"Zibrowius, 1980",509666,Caryophyllia (Caryophyllia) foresti
+286743,Caryophyllia (Caryophyllia) grandis,"Gardiner & Waugh, 1938",509666,Caryophyllia (Caryophyllia) grandis
+1543638,Caryophyllia (Caryophyllia) gravieri,"Kitahara & Cairns, 2021",509666,Caryophyllia (Caryophyllia) gravieri
+286745,Caryophyllia (Caryophyllia) hawaiiensis,"Vaughan, 1907",509666,Caryophyllia (Caryophyllia) hawaiiensis
+286746,Caryophyllia (Caryophyllia) horologium,"Cairns, 1977",509666,Caryophyllia (Caryophyllia) horologium
+286747,Caryophyllia (Caryophyllia) huinayensis,"Cairns, Häussermann & Försterra, 2005",509666,Caryophyllia (Caryophyllia) huinayensis
+135141,Caryophyllia (Caryophyllia) inornata,"(Duncan, 1878)",509666,Caryophyllia (Caryophyllia) inornata
+286748,Caryophyllia (Caryophyllia) japonica,"Marenzeller, 1888",509666,Caryophyllia (Caryophyllia) japonica
+286749,Caryophyllia (Caryophyllia) jogashimaensis,"Eguchi, 1968",509666,Caryophyllia (Caryophyllia) jogashimaensis
+736236,Caryophyllia (Caryophyllia) kellerae,"Cairns & Polonio, 2013",509666,Caryophyllia (Caryophyllia) kellerae
+504172,Caryophyllia (Caryophyllia) laevigata,"Kitahara, Cairns & Miller, 2010",509666,Caryophyllia (Caryophyllia) laevigata
+286751,Caryophyllia (Caryophyllia) lamellifera,"Moseley, 1880",509666,Caryophyllia (Caryophyllia) lamellifera
+173019,Caryophyllia (Caryophyllia) mabahithi,"Gardiner & Waugh, 1938",509666,Caryophyllia (Caryophyllia) mabahithi
+286752,Caryophyllia (Caryophyllia) marmorea,"Cairns, 1984",509666,Caryophyllia (Caryophyllia) marmorea
+504173,Caryophyllia (Caryophyllia) oblonga,"Kitahara, Cairns & Miller, 2010",509666,Caryophyllia (Caryophyllia) oblonga
+286753,Caryophyllia (Caryophyllia) octonaria,"Cairns & Zibrowius, 1997",509666,Caryophyllia (Caryophyllia) octonaria
+286754,Caryophyllia (Caryophyllia) octopali,"Vaughan, 1907",509666,Caryophyllia (Caryophyllia) octopali
+216141,Caryophyllia (Caryophyllia) paradoxus,"Alcock, 1898",509666,Caryophyllia (Caryophyllia) paradoxus
+286755,Caryophyllia (Caryophyllia) paucipalata,"Moseley, 1880",509666,Caryophyllia (Caryophyllia) paucipalata
+286757,Caryophyllia (Caryophyllia) perculta,"Cairns, 1991",509666,Caryophyllia (Caryophyllia) perculta
+286758,Caryophyllia (Caryophyllia) planilamellata,"Dennant, 1906",509666,Caryophyllia (Caryophyllia) planilamellata
+286759,Caryophyllia (Caryophyllia) polygona,"Pourtalès, 1878",509666,Caryophyllia (Caryophyllia) polygona
+173023,Caryophyllia (Caryophyllia) profunda,"Moseley, 1880",509666,Caryophyllia (Caryophyllia) profunda
+503249,Caryophyllia (Caryophyllia) protei,"Duchassaing, 1870",509666,Caryophyllia (Caryophyllia) protei
+286760,Caryophyllia (Caryophyllia) quadragenaria,"Alcock, 1902",509666,Caryophyllia (Caryophyllia) quadragenaria
+286762,Caryophyllia (Caryophyllia) ralphae,"Cairns, 1995",509666,Caryophyllia (Caryophyllia) ralphae
+286763,Caryophyllia (Caryophyllia) rugosa,"Moseley, 1880",509666,Caryophyllia (Caryophyllia) rugosa
+135142,Caryophyllia (Caryophyllia) sarsiae,"Zibrowius, 1974",509666,Caryophyllia (Caryophyllia) sarsiae
+1543639,Caryophyllia (Caryophyllia) scitula,"Kitahara & Cairns, 2021",509666,Caryophyllia (Caryophyllia) scitula
+286765,Caryophyllia (Caryophyllia) scobinosa,"Alcock, 1902",509666,Caryophyllia (Caryophyllia) scobinosa
+286766,Caryophyllia (Caryophyllia) secta,"Cairns & Zibrowius, 1997",509666,Caryophyllia (Caryophyllia) secta
+135143,Caryophyllia (Caryophyllia) seguenzae,"Duncan, 1873",509666,Caryophyllia (Caryophyllia) seguenzae
+216142,Caryophyllia (Caryophyllia) sewelli,"Gardiner & Waugh, 1938",509666,Caryophyllia (Caryophyllia) sewelli
+135144,Caryophyllia (Caryophyllia) smithii,"Stokes & Broderip, 1828",509666,Caryophyllia (Caryophyllia) smithii
+286767,Caryophyllia (Caryophyllia) solida,"Cairns, 1991",509666,Caryophyllia (Caryophyllia) solida
+286770,Caryophyllia (Caryophyllia) squiresi,"Cairns, 1982",509666,Caryophyllia (Caryophyllia) squiresi
+286771,Caryophyllia (Caryophyllia) stellula,"Cairns, 1998",509666,Caryophyllia (Caryophyllia) stellula
+504174,Caryophyllia (Caryophyllia) tangaroae,"Kitahara, Cairns & Miller, 2010",509666,Caryophyllia (Caryophyllia) tangaroae
+286772,Caryophyllia (Caryophyllia) transversalis,"Moseley, 1880",509666,Caryophyllia (Caryophyllia) transversalis
+286774,Caryophyllia (Caryophyllia) valdiviae,"Zibrowius & Gili, 1990",509666,Caryophyllia (Caryophyllia) valdiviae
+504175,Caryophyllia (Caryophyllia) versicolorata,"Kitahara, Cairns & Miller, 2010",509666,Caryophyllia (Caryophyllia) versicolorata
+286776,Caryophyllia (Caryophyllia) zopyros,"Cairns, 1979",509666,Caryophyllia (Caryophyllia) zopyros
+286738,Caryophyllia (Acanthocyathus) decamera,"Cairns, 1998",503252,Caryophyllia (Acanthocyathus) decamera
+286739,Caryophyllia (Acanthocyathus) dentata,"(Moseley, 1880)",503252,Caryophyllia (Acanthocyathus) dentata
+286744,Caryophyllia (Acanthocyathus) grayi,"(Milne Edwards & Haime, 1848)",503252,Caryophyllia (Acanthocyathus) grayi
+286761,Caryophyllia (Acanthocyathus) guangdongensis,"Zou, 1984",503252,Caryophyllia (Acanthocyathus) guangdongensis
+286750,Caryophyllia (Acanthocyathus) karubarica,"Cairns & Zibrowius, 1997",503252,Caryophyllia (Acanthocyathus) karubarica
+286768,Caryophyllia (Acanthocyathus) spinicarens,"(Moseley, 1880)",503252,Caryophyllia (Acanthocyathus) spinicarens
+286769,Caryophyllia (Acanthocyathus) spinigera,"(Saville Kent, 1871)",503252,Caryophyllia (Acanthocyathus) spinigera
+286773,Caryophyllia (Acanthocyathus) unicristata,"Cairns & Zibrowius, 1997",503252,Caryophyllia (Acanthocyathus) unicristata
+289532,Bourneotrochus stellulatus,"(Cairns, 1984)",267275,Bourneotrochus stellulatus
+289499,Bathycyathus chilensis,"Milne Edwards & Haime, 1848",267258,Bathycyathus chilensis
+135132,Aulocyathus atlanticus,"Zibrowius, 1980",135084,Aulocyathus atlanticus
+286720,Aulocyathus juvenescens,"Marenzeller, 1904",135084,Aulocyathus juvenescens
+286721,Aulocyathus matricidus,"(Saville Kent, 1871)",135084,Aulocyathus matricidus
+286722,Aulocyathus recidivus,"(Dennant, 1906)",135084,Aulocyathus recidivus
+286715,Anomocora carinata,"Cairns, 1991",135082,Anomocora carinata
+1593008,Anomocora elongata,"(Studer, 1879)",135082,Anomocora elongata
+135130,Anomocora fecunda,"(Pourtalès, 1871)",135082,Anomocora fecunda
+286716,Anomocora gigas,"(van der Horst, 1931)",135082,Anomocora gigas
+286719,Anomocora prolifera,"(Pourtalès, 1871)",135082,Anomocora prolifera
+206950,Stylocoeniella armata,"(Hemprich & Ehrenberg, 1834)",204053,Stylocoeniella armata
+287774,Stylocoeniella cocosensis,"Veron, 1990",204053,Stylocoeniella cocosensis
+206948,Stylocoeniella guentheri,"(Bassett-Smith, 1890)",204053,Stylocoeniella guentheri
+1583876,Stylocoeniella japonica,"(Yabe & Sugiyama, 1932)",204053,Stylocoeniella japonica
+287775,Stylocoeniella nikei,"Benzoni & Pichon, 2004",204053,Stylocoeniella nikei
+291119,Stephanocoenia intersepta,"(Esper, 1795)",267860,Stephanocoenia intersepta
+290597,Palauastrea ramosa,"Yabe & Sugiyama, 1941",267668,Palauastrea ramosa
+287114,Astrangia atrata,"(Dennant, 1906)",135126,Astrangia atrata
+287115,Astrangia browni,"Palmer, 1928",135126,Astrangia browni
+287116,Astrangia californica,"Durham & Barnard, 1952",135126,Astrangia californica
+287117,Astrangia conferta,"Verrill, 1870",135126,Astrangia conferta
+287118,Astrangia costata,"Verrill, 1866",135126,Astrangia costata
+287119,Astrangia dentata,"Verrill, 1866",135126,Astrangia dentata
+287120,Astrangia equatorialis,"Durham & Barnard, 1952",135126,Astrangia equatorialis
+287121,Astrangia haimei,"Verrill, 1866",135126,Astrangia haimei
+287122,Astrangia howardi,"Durham & Barnard, 1952",135126,Astrangia howardi
+135214,Astrangia macrodentata,"Thiel, 1940",135126,Astrangia macrodentata
+287123,Astrangia mercatoris,"Thiel, 1941",135126,Astrangia mercatoris
+1647106,Astrangia pichoni,"Serra, Neves, Alves & Johnsson, 2023",135126,Astrangia pichoni
+157967,Astrangia poculata,"(Ellis & Solander, 1786)",135126,Astrangia poculata
+287124,Astrangia rathbuni,"Vaughan, 1906",135126,Astrangia rathbuni
+287125,Astrangia solitaria,"(Le Sueur, 1817)",135126,Astrangia solitaria
+287126,Astrangia woodsi,"Wells, 1955",135126,Astrangia woodsi
+289412,Anthemiphyllia dentata,"(Alcock, 1902)",267225,Anthemiphyllia dentata
+289413,Anthemiphyllia frustum,"Cairns, 1994",267225,Anthemiphyllia frustum
+1543492,Anthemiphyllia grossa,"Kitahara & Cairns, 2021",267225,Anthemiphyllia grossa
+289414,Anthemiphyllia macrolobata,"Cairns, 1999",267225,Anthemiphyllia macrolobata
+289415,Anthemiphyllia multidentata,"Cairns, 1999",267225,Anthemiphyllia multidentata
+289416,Anthemiphyllia pacifica,"Vaughan, 1907",267225,Anthemiphyllia pacifica
+346422,Anthemiphyllia patera,"Pourtalès, 1878",267225,Anthemiphyllia patera
+289419,Anthemiphyllia spinifera,"Cairns, 1999",267225,Anthemiphyllia spinifera
+291250,Truncatoguynia irregularis,"Cairns, 1989",267929,Truncatoguynia irregularis
+135208,Stenocyathus vermiformis,"(Pourtalès, 1868)",135122,Stenocyathus vermiformis
+290700,Pedicellocyathus keyesi,"Cairns, 1995",267710,Pedicellocyathus keyesi
+291054,Solenastrea bournoni,"Milne Edwards & Haime, 1849",267842,Solenastrea bournoni
+291055,Solenastrea hyades,"(Dana, 1846)",267842,Solenastrea hyades
+504168,Bachytrochus simplex,"Duncan, 1876",504167,Bachytrochus simplex
+291196,Temnotrochus kermadecensis,"Cairns, 1995",267894,Temnotrochus kermadecensis
+135207,Schizocyathus fissilis,"Pourtalès, 1874",135121,Schizocyathus fissilis
+290848,Pourtalocyathus hispidus,"(Pourtalès, 1878)",267764,Pourtalocyathus hispidus
+135206,Guynia annulata,"Duncan, 1872",135120,Guynia annulata
+291258,Turbinolia stephensoni,"(Wells, 1959)",267932,Turbinolia stephensoni
+291248,Tropidocyathus labidus,"Cairns & Zibrowius, 1997",267928,Tropidocyathus labidus
+291249,Tropidocyathus lessonii,"(Michelin, 1842)",267928,Tropidocyathus lessonii
+291231,Trematotrochus corbicula,"(Pourtalès, 1878)",267917,Trematotrochus corbicula
+291232,Trematotrochus hedleyi,"Dennant, 1906",267917,Trematotrochus hedleyi
+1542914,Thrypticotrochus odonthercus,"Kitahara & Cairns, 2021",267910,Thrypticotrochus odonthercus
+291221,Thrypticotrochus petterdi,"(Dennant, 1906)",267910,Thrypticotrochus petterdi
+1445349,Sphenotrochus variolaris,"Tenison-Woods, 1878",135129,Sphenotrochus variolaris
+135217,Sphenotrochus (Sphenotrochus) andrewianus,"Milne Edwards & Haime, 1848",509478,Sphenotrochus (Sphenotrochus) andrewianus
+287130,Sphenotrochus (Sphenotrochus) aurantiacus,"Marenzeller, 1904",509478,Sphenotrochus (Sphenotrochus) aurantiacus
+287133,Sphenotrochus (Sphenotrochus) evexicostatus,"Cairns & Keller, 1993",509478,Sphenotrochus (Sphenotrochus) evexicostatus
+287134,Sphenotrochus (Sphenotrochus) excavatus,"Tenison-Woods, 1878",509478,Sphenotrochus (Sphenotrochus) excavatus
+287135,Sphenotrochus (Sphenotrochus) gardineri,"Squires, 1961",509478,Sphenotrochus (Sphenotrochus) gardineri
+287137,Sphenotrochus (Sphenotrochus) hancocki,"Durham & Barnard, 1952",509478,Sphenotrochus (Sphenotrochus) hancocki
+287138,Sphenotrochus (Sphenotrochus) imbricaticostatus,"Cairns & Keller, 1993",509478,Sphenotrochus (Sphenotrochus) imbricaticostatus
+287139,Sphenotrochus (Sphenotrochus) lindstroemi,"Cairns, 2000",509478,Sphenotrochus (Sphenotrochus) lindstroemi
+287140,Sphenotrochus (Sphenotrochus) ralphae,"Squires, 1964",509478,Sphenotrochus (Sphenotrochus) ralphae
+287141,Sphenotrochus (Sphenotrochus) squiresi,"Cairns, 1995",509478,Sphenotrochus (Sphenotrochus) squiresi
+287131,Sphenotrochus (Eusthenotrochus) auritus,"Pourtalès, 1874",509479,Sphenotrochus (Eusthenotrochus) auritus
+287136,Sphenotrochus (Eusthenotrochus) gilchristi,"Gardiner, 1905",509479,Sphenotrochus (Eusthenotrochus) gilchristi
+290872,Pseudocyathoceras avis,"(Durham & Barnard, 1952)",267774,Pseudocyathoceras avis
+290776,Pleotrochus venustus,"(Alcock, 1902)",267749,Pleotrochus venustus
+290777,Pleotrochus zibrowii,"Cairns, 1997",267749,Pleotrochus zibrowii
+290771,Platytrochus compressus,"(Tenison-Woods, 1878)",267747,Platytrochus compressus
+1542910,Platytrochus distichus,"Kitahara & Cairns, 2021",267747,Platytrochus distichus
+1443945,Platytrochus dominicensis,"(Vaughan, 1925)",267747,Platytrochus dominicensis
+290772,Platytrochus hastatus,"Dennant, 1902",267747,Platytrochus hastatus
+290773,Platytrochus laevigatus,"Cairns & Parker, 1992",267747,Platytrochus laevigatus
+290774,Platytrochus parisepta,"Cairns & Parker, 1992",267747,Platytrochus parisepta
+527131,Peponocyathus australiensis,"(Duncan, 1870)",135128,Peponocyathus australiensis
+287128,Peponocyathus dawsoni,"Cairns, 1995",135128,Peponocyathus dawsoni
+135216,Peponocyathus folliculus,"(Pourtalès, 1868)",135128,Peponocyathus folliculus
+1289904,Peponocyathus investigatoris,"(Alcock, 1893)",135128,Peponocyathus investigatoris
+287129,Peponocyathus minimus,"(Yabe & Eguchi, 1937)",135128,Peponocyathus minimus
+1509188,Peponocyathus orientalis,"(Duncan, 1876)",135128,Peponocyathus orientalis
+1657874,Peponocyathus sentus,"(Kitahara & Cairns, 2021)",135128,Peponocyathus sentus
+546694,Peponocyathus stimpsonii,"(Pourtalès, 1871)",135128,Peponocyathus stimpsonii
+290497,Notocyathus conicus,"(Alcock, 1902)",267635,Notocyathus conicus
+290498,Notocyathus venustus,"(Alcock, 1902)",267635,Notocyathus venustus
+1597528,Lophotrochus odous,"(Kitahara & Cairns, 2021)",1597527,Lophotrochus odous
+290306,Lissotrochus curvatus,"Cairns, 2004",267559,Lissotrochus curvatus
+290245,Kionotrochus suteri,"Dennant, 1906",267531,Kionotrochus suteri
+290179,Idiotrochus alatus,"Cairns, 2004",267500,Idiotrochus alatus
+1513444,Idiotrochus australis,"(Woods & Duncan, 1865)",267500,Idiotrochus australis
+290180,Idiotrochus emarciatus,"(Duncan, 1865)",267500,Idiotrochus emarciatus
+290181,Idiotrochus kikutii,"(Yabe & Eguchi, 1941)",267500,Idiotrochus kikutii
+1542891,Idiotrochus strongylus,"Kitahara & Cairns, 2021",267500,Idiotrochus strongylus
+290124,Holcotrochus crenulatus,"Dennant, 1904",267489,Holcotrochus crenulatus
+290125,Holcotrochus scriptus,"Dennant, 1902",267489,Holcotrochus scriptus
+509544,Foveolocyathus kitsoni,"(Dennant, 1901)",267439,Foveolocyathus kitsoni
+1542890,Foveolocyathus maestratii,"Kitahara & Cairns, 2021",267439,Foveolocyathus maestratii
+289973,Foveolocyathus parkeri,"Cairns, 2004",267439,Foveolocyathus parkeri
+289974,Foveolocyathus verconis,"(Dennant, 1904)",267439,Foveolocyathus verconis
+289889,Endocyathopora laticostata,"Cairns, 1989",267410,Endocyathopora laticostata
+289844,Dunocyathus parasiticus,"Tenison-Woods, 1878",267400,Dunocyathus parasiticus
+289845,Dunocyathus wallaceae,"Cairns, 2004",267400,Dunocyathus wallaceae
+1747999,Dennantotrochus magnificus,"(Moseley, 1876)",1747998,Dennantotrochus magnificus
+289766,Cyathotrochus nascornatus,"(Gardiner & Waugh, 1938)",267360,Cyathotrochus nascornatus
+289767,Cyathotrochus pileus,"(Alcock, 1902)",267360,Cyathotrochus pileus
+1542886,Cryptotrochus aequus,"Kitahara & Cairns, 2021",267352,Cryptotrochus aequus
+289750,Cryptotrochus brevipalus,"Cairns, 1999",267352,Cryptotrochus brevipalus
+289751,Cryptotrochus carolinensis,"Cairns, 1988",267352,Cryptotrochus carolinensis
+289752,Cryptotrochus javanus,"Cairns, 1988",267352,Cryptotrochus javanus
+1542885,Cryptotrochus palacrotenes,"Kitahara & Cairns, 2021",267352,Cryptotrochus palacrotenes
+289701,Conocyathus formosus,"Cairns, 2004",267337,Conocyathus formosus
+289702,Conocyathus gracilis,"Cairns, 1998",267337,Conocyathus gracilis
+289703,Conocyathus zelandiae,"Duncan, 1876",267337,Conocyathus zelandiae
+289486,Australocyathus vincentinus,"(Dennant, 1904)",267248,Australocyathus vincentinus
+574729,Alatotrochus japonicus,"Tachikawa, 2011",267212,Alatotrochus japonicus
+289389,Alatotrochus rubescens,"(Moseley, 1876)",267212,Alatotrochus rubescens
+207517,Siderastrea radians,"(Pallas, 1766)",204291,Siderastrea radians
+207515,Siderastrea savignyana,"Milne Edwards & Haime, 1849",204291,Siderastrea savignyana
+207516,Siderastrea siderea,"(Ellis & Solander, 1786)",204291,Siderastrea siderea
+430680,Siderastrea stellata,"Verrill, 1868",204291,Siderastrea stellata
+718581,Pseudosiderastrea formosa,"Pichon, Chuang & Chen, 2012",205776,Pseudosiderastrea formosa
+207272,Pseudosiderastrea tayamai,"Yabe & Sugiyama, 1935",205776,Pseudosiderastrea tayamai
+290544,Oulangia bradleyi,"(Verrill, 1866)",267659,Oulangia bradleyi
+290545,Oulangia cyathiformis,"Chevalier, 1971",267659,Oulangia cyathiformis
+346428,Oulangia stokesiana,"Milne Edwards & Haime, 1848",267659,Oulangia stokesiana
+288355,Culicia australiensis,"Hoffmeister, 1933",205610,Culicia australiensis
+288356,Culicia cuticulata,"(Klunzinger, 1879)",205610,Culicia cuticulata
+288357,Culicia excavata,"(Milne Edwards & Haime, 1849)",205610,Culicia excavata
+288358,Culicia fragilis,"Chevalier, 1971",205610,Culicia fragilis
+288359,Culicia hoffmeisteri,"Squires, 1966",205610,Culicia hoffmeisteri
+1289407,Culicia inflata,"(Pourtalès, 1878)",205610,Culicia inflata
+288360,Culicia quinaria,"(Tenison-Woods, 1878)",205610,Culicia quinaria
+288361,Culicia rachelfitzhardingeae,"Cairns, 2006",205610,Culicia rachelfitzhardingeae
+210722,Culicia rubeola,"(Quoy & Gaimard, 1833)",205610,Culicia rubeola
+288362,Culicia smithii,"(Milne Edwards & Haime, 1849)",205610,Culicia smithii
+288363,Culicia stellata,"Dana, 1846",205610,Culicia stellata
+288364,Culicia subaustraliensis,"Ogawa, Takahashi & Sakai, 1997",205610,Culicia subaustraliensis
+210724,Culicia tenella,"Dana, 1846",205610,Culicia tenella
+288367,Culicia tenuisepes,"Ogawa, Takahashi & Sakai, 1997",205610,Culicia tenuisepes
+289666,Cladangia exusta,"Lütken, 1873",267320,Cladangia exusta
+212178,Stylaraea punctata,"(Linnaeus, 1758)",205751,Stylaraea punctata
+1289829,Porites alveolata,"Milne Edwards, 1860",206485,Porites alveolata
+288886,Porites annae,"Crossland, 1952",206485,Porites annae
+288887,Porites aranetai,"Nemenzo, 1955",206485,Porites aranetai
+288888,Porites arnaudi,"Reyes-Bonilla & Carricart-Ganivet, 2000",206485,Porites arnaudi
+288889,Porites astreoides,"Lamarck, 1816",206485,Porites astreoides
+288890,Porites attenuata,"Nemenzo, 1955",206485,Porites attenuata
+207249,Porites australiensis,"Vaughan, 1918",206485,Porites australiensis
+288892,Porites branneri,"Rathbun, 1888",206485,Porites branneri
+411263,Porites brighami,"Vaughan, 1907",206485,Porites brighami
+207242,Porites cocosensis,"Wells, 1950",206485,Porites cocosensis
+288893,Porites colonensis,"Zlatarski, 1990",206485,Porites colonensis
+207226,Porites columnaris,"Klunzinger, 1879",206485,Porites columnaris
+207236,Porites compressa,"Dana, 1846",206485,Porites compressa
+1289827,Porites cribripora,"Dana, 1846",206485,Porites cribripora
+288894,Porites cumulatus,"Nemenzo, 1955",206485,Porites cumulatus
+207229,Porites cylindrica,"Dana, 1846",206485,Porites cylindrica
+288895,Porites decasepta,"Claereboudt, 2006",206485,Porites decasepta
+288896,Porites deformis,"Nemenzo, 1955",206485,Porites deformis
+288897,Porites densa,"Vaughan, 1918",206485,Porites densa
+288898,Porites desilveri,"Veron, 2000",206485,Porites desilveri
+411268,Porites divaricata,"Le Sueur, 1820",206485,Porites divaricata
+207245,Porites echinulata,"Klunzinger, 1879",206485,Porites echinulata
+288899,Porites eridani,"Umbgrove, 1940",206485,Porites eridani
+288900,Porites evermanni,"Vaughan, 1907",206485,Porites evermanni
+862574,Porites exserta,"Pillai, 1967",206485,Porites exserta
+1378069,Porites farasani,"Benzoni & Terraneo, 2019",206485,Porites farasani
+288901,Porites flavus,"Veron, 2000",206485,Porites flavus
+716607,Porites fontanesii,"Benzoni & Stefani, 2012",206485,Porites fontanesii
+288902,Porites furcata,"Lamarck, 1816",206485,Porites furcata
+1289811,Porites gaimardi,"Milne Edwards & Haime, 1851",206485,Porites gaimardi
+1378070,Porites hadramauti,"Benzoni & Terraneo, 2019",206485,Porites hadramauti
+288904,Porites harrisoni,"Veron, 2000",206485,Porites harrisoni
+1587969,Porites hawaiensis,"Bernard, 1905",206485,Porites hawaiensis
+288905,Porites heronensis,"Veron, 1985",206485,Porites heronensis
+207237,Porites horizontalata,"Hoffmeister, 1925",206485,Porites horizontalata
+869070,Porites latistellata,"Quelch, 1886",206485,Porites latistellata
+207228,Porites lichen,"(Dana, 1846)",206485,Porites lichen
+207225,Porites lobata,"Dana, 1846",206485,Porites lobata
+207246,Porites lutea,"Milne Edwards & Haime, 1851",206485,Porites lutea
+862573,Porites mannarensis,"Pillai, 1967",206485,Porites mannarensis
+288907,Porites mayeri,"Vaughan, 1918",206485,Porites mayeri
+862572,Porites minicoiensis,"Pillai, 1967",206485,Porites minicoiensis
+367816,Porites monticulosa,"Dana, 1846",206485,Porites monticulosa
+207232,Porites murrayensis,"Vaughan, 1918",206485,Porites murrayensis
+288908,Porites myrmidonensis,"Veron, 1985",206485,Porites myrmidonensis
+288909,Porites napopora,"Veron, 2000",206485,Porites napopora
+288910,Porites negrosensis,"Veron, 1990",206485,Porites negrosensis
+207234,Porites nigrescens,"Dana, 1846",206485,Porites nigrescens
+207224,Porites nodifera,"Klunzinger, 1879",206485,Porites nodifera
+288911,Porites okinawensis,"Veron, 1990",206485,Porites okinawensis
+1289809,Porites palmata,"Dana, 1846",206485,Porites palmata
+288912,Porites panamensis,"Verrill, 1866",206485,Porites panamensis
+207238,Porites porites,"(Pallas, 1766)",206485,Porites porites
+411271,Porites profundus,"Rehberg, 1892",206485,Porites profundus
+207250,Porites pukoensis,"Vaughan, 1907",206485,Porites pukoensis
+758221,Porites randalli,"Forsman & Birkeland, 2009",206485,Porites randalli
+763798,Porites rugosa,"Veron & Fenner, 2000",206485,Porites rugosa
+207231,Porites rus,"(Forskål, 1775)",206485,Porites rus
+288914,Porites sillimaniana,"Nemenzo, 1976",206485,Porites sillimaniana
+207227,Porites solida,"(Forskål, 1775)",206485,Porites solida
+207244,Porites somaliensis,"Gravier, 1910",206485,Porites somaliensis
+288915,Porites stephensoni,"Crossland, 1952",206485,Porites stephensoni
+759336,Porites superfusa,"Gardiner, 1898",206485,Porites superfusa
+288916,Porites sverdrupi,"Durham, 1947",206485,Porites sverdrupi
+288918,Porites vaughani,"Crossland, 1952",206485,Porites vaughani
+288267,Goniopora albiconus,"Veron, 2000",205476,Goniopora albiconus
+1532247,Goniopora arbuscula,"Umbgrove, 1939",205476,Goniopora arbuscula
+288268,Goniopora burgosi,"Nemenzo, 1955",205476,Goniopora burgosi
+764224,Goniopora calicularis,"(Lamarck, 1816)",205476,Goniopora calicularis
+288269,Goniopora cellulosa,"Veron, 1990",205476,Goniopora cellulosa
+288270,Goniopora ciliatus,"Veron, 2000",205476,Goniopora ciliatus
+207221,Goniopora columna,"Dana, 1846",205476,Goniopora columna
+886936,Goniopora diminuta,"(Veron, 2000)",205476,Goniopora diminuta
+207210,Goniopora djiboutiensis,"Vaughan, 1907",205476,Goniopora djiboutiensis
+288271,Goniopora eclipsensis,"Veron & Pichon, 1982",205476,Goniopora eclipsensis
+288272,Goniopora fruticosa,"Saville-Kent, 1891",205476,Goniopora fruticosa
+759933,Goniopora granulosa,"Pillai & Scheer, 1976",205476,Goniopora granulosa
+207208,Goniopora lobata,"Milne Edwards, 1860",205476,Goniopora lobata
+288273,Goniopora norfolkensis,"Veron & Pichon, 1982",205476,Goniopora norfolkensis
+764226,Goniopora paliformis,"(Veron, 2000)",205476,Goniopora paliformis
+288274,Goniopora palmensis,"Veron & Pichon, 1982",205476,Goniopora palmensis
+288275,Goniopora pandoraensis,"Veron & Pichon, 1982",205476,Goniopora pandoraensis
+288276,Goniopora pearsoni,"Veron, 2000",205476,Goniopora pearsoni
+759975,Goniopora pedunculata,"Blainville, 1830",205476,Goniopora pedunculata
+288277,Goniopora pendulus,"Veron, 1985",205476,Goniopora pendulus
+1264223,Goniopora petiolata,"Nemenzo, 1955",205476,Goniopora petiolata
+207220,Goniopora planulata,"(Ehrenberg, 1834)",205476,Goniopora planulata
+288278,Goniopora polyformis,"(Zou, 1980)",205476,Goniopora polyformis
+207205,Goniopora savignyi,"Dana, 1846",205476,Goniopora savignyi
+207212,Goniopora somaliensis,"Vaughan, 1907",205476,Goniopora somaliensis
+207219,Goniopora stokesi,"Milne Edwards & Haime, 1851",205476,Goniopora stokesi
+288280,Goniopora sultani,"Veron, DeVantier & Turak, 2000",205476,Goniopora sultani
+764222,Goniopora tantillus,"(Claereboudt & Al Amri, 2004)",205476,Goniopora tantillus
+207213,Goniopora tenella,"(Quelch, 1886)",205476,Goniopora tenella
+207211,Goniopora tenuidens,"(Quelch, 1886)",205476,Goniopora tenuidens
+764221,Bernardpora stutchburyi,"(Wells, 1955)",764093,Bernardpora stutchburyi
+288720,Pachyseris foliosa,"Veron, 1990",206073,Pachyseris foliosa
+288721,Pachyseris gemmae,"Nemenzo, 1955",206073,Pachyseris gemmae
+815344,Pachyseris inattesa,"Benzoni & Terraneo, 2014",206073,Pachyseris inattesa
+411243,Pachyseris involuta,"Studer, 1878",206073,Pachyseris involuta
+207292,Pachyseris rugosa,"(Lamarck, 1801)",206073,Pachyseris rugosa
+207293,Pachyseris speciosa,"(Dana, 1846)",206073,Pachyseris speciosa
+1542921,Fungiacyathus (Fungiacyathus) discussus,"Kitahara & Cairns, 2021",510036,Fungiacyathus (Fungiacyathus) discussus
+135204,Fungiacyathus (Fungiacyathus) fragilis,"Sars, 1872",510036,Fungiacyathus (Fungiacyathus) fragilis
+287079,Fungiacyathus (Fungiacyathus) multicarinatus,"Cairns, 1998",510036,Fungiacyathus (Fungiacyathus) multicarinatus
+287080,Fungiacyathus (Fungiacyathus) paliferus,"(Alcock, 1902)",510036,Fungiacyathus (Fungiacyathus) paliferus
+346426,Fungiacyathus (Fungiacyathus) pusillus,"(De Pourtalès, 1868)",510036,Fungiacyathus (Fungiacyathus) pusillus
+287085,Fungiacyathus (Fungiacyathus) sandoi,"Cairns, 1999",510036,Fungiacyathus (Fungiacyathus) sandoi
+287087,Fungiacyathus (Fungiacyathus) stephanus,"(Alcock, 1893)",510036,Fungiacyathus (Fungiacyathus) stephanus
+135203,Fungiacyathus (Bathyactis) crispus,"(Pourtalès, 1871)",510037,Fungiacyathus (Bathyactis) crispus
+287073,Fungiacyathus (Bathyactis) dennanti,"Cairns & Parker, 1992",510037,Fungiacyathus (Bathyactis) dennanti
+287074,Fungiacyathus (Bathyactis) fissidiscus,"Cairns & Zibrowius, 1997",510037,Fungiacyathus (Bathyactis) fissidiscus
+287075,Fungiacyathus (Bathyactis) fissilis,"Cairns, 1984",510037,Fungiacyathus (Bathyactis) fissilis
+287076,Fungiacyathus (Bathyactis) granulosus,"Cairns, 1989",510037,Fungiacyathus (Bathyactis) granulosus
+287077,Fungiacyathus (Bathyactis) hydra,"Zibrowius & Gili, 1990",510037,Fungiacyathus (Bathyactis) hydra
+135205,Fungiacyathus (Bathyactis) marenzelleri,"(Vaughan, 1906)",510037,Fungiacyathus (Bathyactis) marenzelleri
+287078,Fungiacyathus (Bathyactis) margaretae,"Cairns, 1995",510037,Fungiacyathus (Bathyactis) margaretae
+1542947,Fungiacyathus (Bathyactis) muricatus,"Kitahara & Cairns, 2021",510037,Fungiacyathus (Bathyactis) muricatus
+287081,Fungiacyathus (Bathyactis) pliciseptus,"Keller, 1981",510037,Fungiacyathus (Bathyactis) pliciseptus
+287082,Fungiacyathus (Bathyactis) pseudostephanus,"Keller, 1976",510037,Fungiacyathus (Bathyactis) pseudostephanus
+287086,Fungiacyathus (Bathyactis) sibogae,"(Alcock, 1902)",510037,Fungiacyathus (Bathyactis) sibogae
+287088,Fungiacyathus (Bathyactis) symmetricus,"(Pourtalès, 1871)",510037,Fungiacyathus (Bathyactis) symmetricus
+287089,Fungiacyathus (Bathyactis) turbinolioides,"Cairns, 1989",510037,Fungiacyathus (Bathyactis) turbinolioides
+287090,Fungiacyathus (Bathyactis) variegatus,"Cairns, 1989",510037,Fungiacyathus (Bathyactis) variegatus
+287043,Truncatoflabellum aculeatum,"(Milne Edwards & Haime, 1848)",135118,Truncatoflabellum aculeatum
+287044,Truncatoflabellum angiostomum,"(Folkeson, 1919)",135118,Truncatoflabellum angiostomum
+287045,Truncatoflabellum angustum,"Cairns & Zibrowius, 1997",135118,Truncatoflabellum angustum
+287046,Truncatoflabellum arcuatum,"Cairns, 1995",135118,Truncatoflabellum arcuatum
+287047,Truncatoflabellum australiensis,"Cairns, 1998",135118,Truncatoflabellum australiensis
+287048,Truncatoflabellum candeanum,"(Milne Edwards & Haime, 1848)",135118,Truncatoflabellum candeanum
+287049,Truncatoflabellum carinatum,"Cairns, 1989",135118,Truncatoflabellum carinatum
+1445491,Truncatoflabellum compressum,"(Lamarck, 1801)",135118,Truncatoflabellum compressum
+287050,Truncatoflabellum crassum,"(Milne Edwards & Haime, 1848)",135118,Truncatoflabellum crassum
+287051,Truncatoflabellum cumingii,"(Milne Edwards & Haime, 1848)",135118,Truncatoflabellum cumingii
+287052,Truncatoflabellum dens,"(Alcock, 1902)",135118,Truncatoflabellum dens
+287053,Truncatoflabellum formosum,"Cairns, 1989",135118,Truncatoflabellum formosum
+287054,Truncatoflabellum gardineri,"Cairns & Keller, 1993",135118,Truncatoflabellum gardineri
+287055,Truncatoflabellum inconstans,"(Marenzeller, 1904)",135118,Truncatoflabellum inconstans
+287056,Truncatoflabellum incrustatum,"Cairns, 1989",135118,Truncatoflabellum incrustatum
+287057,Truncatoflabellum irregulare,"(Semper, 1872)",135118,Truncatoflabellum irregulare
+287058,Truncatoflabellum macroeschara,"Cairns, 1998",135118,Truncatoflabellum macroeschara
+1398311,Truncatoflabellum madrasensis,"Tenjing, Krishnan, Samuel & Purvaja, 2019",135118,Truncatoflabellum madrasensis
+287059,Truncatoflabellum martensii,"(Studer, 1878)",135118,Truncatoflabellum martensii
+287060,Truncatoflabellum mortenseni,"Cairns & Zibrowius, 1997",135118,Truncatoflabellum mortenseni
+871075,Truncatoflabellum mozambiquensis,"Cairns, 2016",135118,Truncatoflabellum mozambiquensis
+287061,Truncatoflabellum multispinosum,"Cairns & Keller, 1993",135118,Truncatoflabellum multispinosum
+287062,Truncatoflabellum paripavoninum,"(Alcock, 1894)",135118,Truncatoflabellum paripavoninum
+287063,Truncatoflabellum phoenix,"Cairns, 1995",135118,Truncatoflabellum phoenix
+287064,Truncatoflabellum pusillum,"Cairns, 1989",135118,Truncatoflabellum pusillum
+1543250,Truncatoflabellum quadratum,"Kitahara & Cairns, 2021",135118,Truncatoflabellum quadratum
+287065,Truncatoflabellum spheniscus,"(Dana, 1846)",135118,Truncatoflabellum spheniscus
+135202,Truncatoflabellum stabile,"(Marenzeller, 1904)",135118,Truncatoflabellum stabile
+287067,Truncatoflabellum trapezoideum,"(Keller, 1981)",135118,Truncatoflabellum trapezoideum
+287068,Truncatoflabellum truncum,"(Cairns, 1982)",135118,Truncatoflabellum truncum
+287069,Truncatoflabellum vanuatu,"(Wells, 1984)",135118,Truncatoflabellum vanuatu
+287070,Truncatoflabellum veroni,"Cairns, 1998",135118,Truncatoflabellum veroni
+287071,Truncatoflabellum vigintifarium,"Cairns, 1999",135118,Truncatoflabellum vigintifarium
+287072,Truncatoflabellum zuluense,"Cairns & Keller, 1993",135118,Truncatoflabellum zuluense
+288449,Rhizotrochus flabelliformis,"Cairns, 1989",205741,Rhizotrochus flabelliformis
+288450,Rhizotrochus levidensis,"Gardiner, 1898",205741,Rhizotrochus levidensis
+288451,Rhizotrochus tuberculatus,"(Tenison-Woods, 1879)",205741,Rhizotrochus tuberculatus
+216159,Rhizotrochus typus,"Milne Edwards & Haime, 1848",205741,Rhizotrochus typus
+290837,Polymyces fragilis,"(Pourtalès, 1868)",267758,Polymyces fragilis
+290838,Polymyces montereyensis,"(Durham, 1947)",267758,Polymyces montereyensis
+290839,Polymyces wellsi,"Cairns, 1991",267758,Polymyces wellsi
+288824,Placotrochus laevis,"Milne Edwards & Haime, 1848",206195,Placotrochus laevis
+287040,Placotrochides cylindrica,"Cairns, 2004",135117,Placotrochides cylindrica
+135201,Placotrochides frustum,"Cairns, 1979",135117,Placotrochides frustum
+287041,Placotrochides minuta,"Cairns, 2004",135117,Placotrochides minuta
+1543205,Placotrochides prolatus,"Kitahara & Cairns, 2021",135117,Placotrochides prolatus
+287042,Placotrochides scaphula,"Alcock, 1902",135117,Placotrochides scaphula
+1543206,Placotrochides vermiculatus,"Kitahara & Cairns, 2021",135117,Placotrochides vermiculatus
+1543207,Placotrochides willeyi,"Kitahara & Cairns, 2021",135117,Placotrochides willeyi
+1290454,Placotrochides yapensis,"Li, Yu-Rong & Xu, 2017",135117,Placotrochides yapensis
+135200,Monomyces pygmaea,"(Risso, 1827)",135116,Monomyces pygmaea
+287039,Monomyces rubrum,"(Quoy & Gaimard, 1833)",135116,Monomyces rubrum
+173056,Javania antarctica,"(Gravier, 1914)",135115,Javania antarctica
+287032,Javania borealis,"Cairns, 1994",135115,Javania borealis
+135198,Javania cailleti,"(Duchassaing & Michelotti, 1864)",135115,Javania cailleti
+287033,Javania californica,"Cairns, 1994",135115,Javania californica
+1563632,Javania clavata,"(Michelotti, 1871)",135115,Javania clavata
+736239,Javania cristata,"Cairns & Polonio, 2013",135115,Javania cristata
+1543203,Javania deforgesi,"Kitahara & Cairns, 2021",135115,Javania deforgesi
+388635,Javania erhardti,"Cairns, 2004",135115,Javania erhardti
+287034,Javania exserta,"Cairns, 1999",135115,Javania exserta
+287035,Javania fusca,"(Vaughan, 1907)",135115,Javania fusca
+287036,Javania insignis,"Duncan, 1876",135115,Javania insignis
+287037,Javania lamprotichum,"(Moseley, 1880)",135115,Javania lamprotichum
+135199,Javania pseudoalabastra,"Zibrowius, 1974",135115,Javania pseudoalabastra
+411197,Flabellum laciniatum,"(Philippi, 1841)",135114,Flabellum laciniatum
+135194,Flabellum (Ulocyathus) alabastrum,"Moseley, 1876",509582,Flabellum (Ulocyathus) alabastrum
+135195,Flabellum (Ulocyathus) angulare,"Moseley, 1876",509582,Flabellum (Ulocyathus) angulare
+286997,Flabellum (Ulocyathus) aotearoa,"Squires, 1964",509582,Flabellum (Ulocyathus) aotearoa
+346424,Flabellum (Ulocyathus) apertum,"Moseley, 1876",509582,Flabellum (Ulocyathus) apertum
+287005,Flabellum (Ulocyathus) conuis,"Moseley, 1880",509582,Flabellum (Ulocyathus) conuis
+287006,Flabellum (Ulocyathus) daphnense,"Durham & Barnard, 1952",509582,Flabellum (Ulocyathus) daphnense
+287007,Flabellum (Ulocyathus) deludens,"Marenzeller, 1904",509582,Flabellum (Ulocyathus) deludens
+1542969,Flabellum (Ulocyathus) foreti,"Kitahara & Cairns, 2021",509582,Flabellum (Ulocyathus) foreti
+287010,Flabellum (Ulocyathus) hoffmeisteri,"Cairns & Parker, 1992",509582,Flabellum (Ulocyathus) hoffmeisteri
+287011,Flabellum (Ulocyathus) japonicum,"Moseley, 1880",509582,Flabellum (Ulocyathus) japonicum
+881529,Flabellum (Ulocyathus) kerguelensis,"Cairns & Zibrowius, 2016",509582,Flabellum (Ulocyathus) kerguelensis
+287014,Flabellum (Ulocyathus) lowekeyesi,"Squires & Ralph, 1965",509582,Flabellum (Ulocyathus) lowekeyesi
+135197,Flabellum (Ulocyathus) macandrewi,"Gray, 1849",509582,Flabellum (Ulocyathus) macandrewi
+287016,Flabellum (Ulocyathus) marcus,"Keller, 1974",509582,Flabellum (Ulocyathus) marcus
+287017,Flabellum (Ulocyathus) marenzelleri,"Cairns, 1989",509582,Flabellum (Ulocyathus) marenzelleri
+287018,Flabellum (Ulocyathus) messum,"Alcock, 1902",509582,Flabellum (Ulocyathus) messum
+287019,Flabellum (Ulocyathus) moseleyi,"Pourtalès, 1880",509582,Flabellum (Ulocyathus) moseleyi
+287024,Flabellum (Ulocyathus) sexcostatum,"Cairns, 1989",509582,Flabellum (Ulocyathus) sexcostatum
+287030,Flabellum (Ulocyathus) tuthilli,"Hoffmeister, 1933",509582,Flabellum (Ulocyathus) tuthilli
+286996,Flabellum (Flabellum) angustum,"Yabe & Eguchi, 1942",509581,Flabellum (Flabellum) angustum
+287000,Flabellum (Flabellum) arcuatile,"Cairns, 1999",509581,Flabellum (Flabellum) arcuatile
+287001,Flabellum (Flabellum) areum,"Cairns, 1982",509581,Flabellum (Flabellum) areum
+287002,Flabellum (Flabellum) atlanticum,"Cairns, 1979",509581,Flabellum (Flabellum) atlanticum
+287003,Flabellum (Flabellum) australe,"Moseley, 1880",509581,Flabellum (Flabellum) australe
+287004,Flabellum (Flabellum) campanulatum,"Holdsworth, 1862",509581,Flabellum (Flabellum) campanulatum
+135196,Flabellum (Flabellum) chunii,"Marenzeller, 1904",509581,Flabellum (Flabellum) chunii
+736238,Flabellum (Flabellum) cinctutum,"Cairns & Polonio, 2013",509581,Flabellum (Flabellum) cinctutum
+173052,Flabellum (Flabellum) curvatum,"Moseley, 1880",509581,Flabellum (Flabellum) curvatum
+173049,Flabellum (Flabellum) flexuosum,"Cairns, 1982",509581,Flabellum (Flabellum) flexuosum
+287009,Flabellum (Flabellum) folkesoni,"Cairns, 1998",509581,Flabellum (Flabellum) folkesoni
+173054,Flabellum (Flabellum) gardineri,"Cairns, 1982",509581,Flabellum (Flabellum) gardineri
+173050,Flabellum (Flabellum) impensum,"Squires, 1962",509581,Flabellum (Flabellum) impensum
+287012,Flabellum (Flabellum) knoxi,"Ralph & Squires, 1962",509581,Flabellum (Flabellum) knoxi
+287013,Flabellum (Flabellum) lamellulosum,"Alcock, 1902",509581,Flabellum (Flabellum) lamellulosum
+881530,Flabellum (Flabellum) leptoconus,"Cairns & Zibrowius, 2016",509581,Flabellum (Flabellum) leptoconus
+287015,Flabellum (Flabellum) magnificum,"Marenzeller, 1904",509581,Flabellum (Flabellum) magnificum
+1831278,Flabellum (Flabellum) oclairi,"Cairns, 2023",509581,Flabellum (Flabellum) oclairi
+287020,Flabellum (Flabellum) ongulense,"Eguchi, 1965",509581,Flabellum (Flabellum) ongulense
+287021,Flabellum (Flabellum) patens,"Moseley, 1880",509581,Flabellum (Flabellum) patens
+287022,Flabellum (Flabellum) pavoninum,"Lesson, 1831",509581,Flabellum (Flabellum) pavoninum
+287023,Flabellum (Flabellum) politum,"Cairns, 1989",509581,Flabellum (Flabellum) politum
+287026,Flabellum (Flabellum) thouarsii,"Milne Edwards & Haime, 1848",509581,Flabellum (Flabellum) thouarsii
+287031,Flabellum (Flabellum) vaughani,"Cairns, 1984",509581,Flabellum (Flabellum) vaughani
+345589,Falcatoflabellum raoulensis,"Cairns, 1995",267433,Falcatoflabellum raoulensis
+289523,Blastotrochus nutrix,"Milne Edwards & Haime, 1848",267267,Blastotrochus nutrix
+291051,Simplastrea vesicularis,"Umbgrove, 1939",267839,Simplastrea vesicularis
+290363,Montigyra kenti,"Matthai, 1928",267598,Montigyra kenti
+207496,Gyrosmilia interrupta,"(Hemprich & Ehrenberg, 1834)",205315,Gyrosmilia interrupta
+288113,Galaxea acrhelia,"Veron, 2000",205332,Galaxea acrhelia
+288114,Galaxea alta,"Nemenzo, 1979",205332,Galaxea alta
+207368,Galaxea astreata,"(Lamarck, 1816)",205332,Galaxea astreata
+1760066,Galaxea crassiseptata,"Latypov & Dautova, 1998",205332,Galaxea crassiseptata
+288115,Galaxea cryptoramosa,"Fenner & Veron, 2000",205332,Galaxea cryptoramosa
+207366,Galaxea fascicularis,"(Linnaeus, 1767)",205332,Galaxea fascicularis
+707460,Galaxea horrescens,"(Dana, 1846)",205332,Galaxea horrescens
+288116,Galaxea longisepta,"Fenner & Veron, 2000",205332,Galaxea longisepta
+760512,Galaxea pauciradiata,"(Blainville, 1830)",205332,Galaxea pauciradiata
+288117,Galaxea paucisepta,"Claereboudt, 1990",205332,Galaxea paucisepta
+759206,Galaxea vesiculosa,"Latypov, 2014",205332,Galaxea vesiculosa
+1048073,Fimbriaphyllia ancora,"(Veron & Pichon, 1980)",1047875,Fimbriaphyllia ancora
+1048074,Fimbriaphyllia divisa,"(Veron & Pichon, 1980)",1047875,Fimbriaphyllia divisa
+1048076,Fimbriaphyllia paraancora,"(Veron, 1990)",1047875,Fimbriaphyllia paraancora
+1048080,Fimbriaphyllia paradivisa,"(Veron, 1990)",1047875,Fimbriaphyllia paradivisa
+1048079,Fimbriaphyllia yaeyamaensis,"(Shirai, 1980)",1047875,Fimbriaphyllia yaeyamaensis
+709028,Euphyllia baliensis,"Turak, Devantier & Erdman, 2012",206703,Euphyllia baliensis
+289214,Euphyllia cristata,"Chevalier, 1971",206703,Euphyllia cristata
+207617,Euphyllia glabrescens,"(Chamisso & Eysenhardt, 1821)",206703,Euphyllia glabrescens
+759204,Euphyllia grandiseptata,"Latypov, 2014",206703,Euphyllia grandiseptata
+289218,Euphyllia paraglabrescens,"Veron, 1990",206703,Euphyllia paraglabrescens
+211419,Ctenella chagius,"Matthai, 1928",206629,Ctenella chagius
+207613,Coeloseris mayeri,"Vaughan, 1918",206905,Coeloseris mayeri
+289209,Turbinaria bifrons,"Brüggemann, 1877",206641,Turbinaria bifrons
+767408,Turbinaria conica,"Klunzinger, 1879",206641,Turbinaria conica
+289210,Turbinaria conspicua,"Bernard, 1896",206641,Turbinaria conspicua
+207509,Turbinaria crater,"(Pallas, 1766)",206641,Turbinaria crater
+1263559,Turbinaria cylindrica,"Nemenzo, 1960",206641,Turbinaria cylindrica
+207506,Turbinaria frondens,"(Dana, 1846)",206641,Turbinaria frondens
+289211,Turbinaria heronensis,"Wells, 1959",206641,Turbinaria heronensis
+207505,Turbinaria irregularis,"Bernard, 1896",206641,Turbinaria irregularis
+207511,Turbinaria mesenterina,"(Lamarck, 1816)",206641,Turbinaria mesenterina
+289212,Turbinaria patula,"(Dana, 1846)",206641,Turbinaria patula
+289213,Turbinaria radicalis,"Bernard, 1896",206641,Turbinaria radicalis
+207507,Turbinaria reniformis,"Bernard, 1896",206641,Turbinaria reniformis
+207510,Turbinaria stellulata,"(Lamarck, 1816)",206641,Turbinaria stellulata
+367759,Tubastraea aurea,"(Quoy & Gaimard, 1833)",267930,Tubastraea aurea
+1599227,Tubastraea chloromura,"Yiu & Qiu, 2022",267930,Tubastraea chloromura
+291251,Tubastraea coccinea,"Lesson, 1830",267930,Tubastraea coccinea
+1599225,Tubastraea dendroida,"Yiu & Qiu, 2022",267930,Tubastraea dendroida
+291252,Tubastraea diaphana,"(Dana, 1846)",267930,Tubastraea diaphana
+291253,Tubastraea faulkneri,"Wells, 1982",267930,Tubastraea faulkneri
+291254,Tubastraea floreana,"Wells, 1982",267930,Tubastraea floreana
+1543918,Tubastraea megacorallita,"Yiu, Chung & Qiu, 2021",267930,Tubastraea megacorallita
+291255,Tubastraea micranthus,"(Ehrenberg, 1834)",267930,Tubastraea micranthus
+1670300,Tubastraea stimpsonii,"(Verrill, 1866)",267930,Tubastraea stimpsonii
+291256,Tubastraea tagusensis,"Wells, 1982",267930,Tubastraea tagusensis
+1599228,Tubastraea violacea,"Yiu & Qiu, 2022",267930,Tubastraea violacea
+291246,Trochopsammia infundibulum,"Pourtalès, 1878",267927,Trochopsammia infundibulum
+291209,Thecopsammia elongata,"Moseley, 1880",267904,Thecopsammia elongata
+291210,Thecopsammia socialis,"Pourtalès, 1868",267904,Thecopsammia socialis
+289175,Rhizopsammia annae,"(van der Horst, 1933)",206565,Rhizopsammia annae
+289176,Rhizopsammia bermudensis,"Wells, 1972",206565,Rhizopsammia bermudensis
+289177,Rhizopsammia compacta,"Sheppard & Sheppard, 1991",206565,Rhizopsammia compacta
+1543478,Rhizopsammia cylindrica,"Kitahara & Cairns, 2021",206565,Rhizopsammia cylindrica
+289178,Rhizopsammia goesi,"(Lindström, 1877)",206565,Rhizopsammia goesi
+1543479,Rhizopsammia laciniosa,"Kitahara & Cairns, 2021",206565,Rhizopsammia laciniosa
+210738,Rhizopsammia minuta,"van der Horst, 1922",206565,Rhizopsammia minuta
+289179,Rhizopsammia nuda,"van der Horst, 1926",206565,Rhizopsammia nuda
+1543480,Rhizopsammia propagata,"Kitahara & Cairns, 2021",206565,Rhizopsammia propagata
+289180,Rhizopsammia pulchra,"Verrill, 1870",206565,Rhizopsammia pulchra
+210737,Rhizopsammia verrilli,"van der Horst, 1922",206565,Rhizopsammia verrilli
+289181,Rhizopsammia wellingtoni,"Wells, 1982",206565,Rhizopsammia wellingtoni
+210736,Rhizopsammia wettsteini,"Scheer & Pillai, 1983",206565,Rhizopsammia wettsteini
+290849,Pourtalopsammia togata,"(van der Horst, 1927)",267765,Pourtalopsammia togata
+290500,Notophyllia etheridgi,"Hoffmeister, 1933",267637,Notophyllia etheridgi
+290501,Notophyllia hecki,"Cairns, 2004",267637,Notophyllia hecki
+290502,Notophyllia piscacauda,"Cairns, 1998",267637,Notophyllia piscacauda
+290503,Notophyllia recta,"Dennant, 1906",267637,Notophyllia recta
+1338131,Morabeza benitoi,"Ocaña & Brito, 2019",1338130,Morabeza benitoi
+135191,Leptopsammia britannica,"(Duncan, 1870)",135113,Leptopsammia britannica
+286989,Leptopsammia chevalieri,"Zibrowius, 1980",135113,Leptopsammia chevalieri
+286990,Leptopsammia columna,"Folkeson, 1919",135113,Leptopsammia columna
+286991,Leptopsammia crassa,"van der Horst, 1922",135113,Leptopsammia crassa
+135192,Leptopsammia formosa,"(Gravier, 1915)",135113,Leptopsammia formosa
+286992,Leptopsammia poculum,"(Alcock, 1902)",135113,Leptopsammia poculum
+135193,Leptopsammia pruvoti,"Lacaze-Duthiers, 1897",135113,Leptopsammia pruvoti
+286993,Leptopsammia queenslandiae,"Wells, 1964",135113,Leptopsammia queenslandiae
+286994,Leptopsammia stokesiana,"Milne Edwards & Haime, 1848",135113,Leptopsammia stokesiana
+286995,Leptopsammia trinitatis,"Hubbard & Wells, 1987",135113,Leptopsammia trinitatis
+207501,Heteropsammia cochlea,"(Spengler, 1781)",205633,Heteropsammia cochlea
+288393,Heteropsammia eupsammides,"(Gray, 1849)",205633,Heteropsammia eupsammides
+411211,Heteropsammia moretonensis,"Wells, 1964",205633,Heteropsammia moretonensis
+289892,Endopsammia philippensis,"Milne Edwards & Haime, 1848",267412,Endopsammia philippensis
+289893,Endopsammia pourtalesi,"(Durham & Barnard, 1952)",267412,Endopsammia pourtalesi
+289894,Endopsammia regularis,"(Gardiner, 1899)",267412,Endopsammia regularis
+289890,Endopachys bulbosa,"Cairns & Zibrowius, 1997",267411,Endopachys bulbosa
+289891,Endopachys grayi,"Milne Edwards & Haime, 1848",267411,Endopachys grayi
+157965,Enallopsammia profunda,"(Pourtalès, 1867)",135112,Enallopsammia profunda
+286988,Enallopsammia pusilla,"(Alcock, 1902)",135112,Enallopsammia pusilla
+135190,Enallopsammia rostrata,"(Pourtalès, 1878)",135112,Enallopsammia rostrata
+135188,Eguchipsammia cornucopia,"(De Pourtalès, 1871)",135111,Eguchipsammia cornucopia
+286983,Eguchipsammia fistula,"(Alcock, 1902)",135111,Eguchipsammia fistula
+135189,Eguchipsammia gaditana,"(Duncan, 1873)",135111,Eguchipsammia gaditana
+286984,Eguchipsammia japonica,"(Rehberg, 1892)",135111,Eguchipsammia japonica
+286985,Eguchipsammia serpentina,"(Vaughan, 1907)",135111,Eguchipsammia serpentina
+1543473,Eguchipsammia serrula,"Kitahara & Cairns, 2021",135111,Eguchipsammia serrula
+286986,Eguchipsammia strigosa,"Cairns, 2000",135111,Eguchipsammia strigosa
+286987,Eguchipsammia wellsi,"(Eguchi, 1968)",135111,Eguchipsammia wellsi
+1547971,Ednapsammia columnapriva,"Filander, 2021",1547972,Ednapsammia columnapriva
+289843,Duncanopsammia axifuga,"(Milne Edwards & Haime, 1848)",267399,Duncanopsammia axifuga
+1469809,Duncanopsammia peltata,"(Esper, 1790)",267399,Duncanopsammia peltata
+289809,Dichopsammia granulosa,"Song, 1994",267384,Dichopsammia granulosa
+286961,Dendrophyllia aculeata,"Latypov, 1990",135110,Dendrophyllia aculeata
+286962,Dendrophyllia alcocki,"(Wells, 1954)",135110,Dendrophyllia alcocki
+135184,Dendrophyllia alternata,"Pourtalès, 1880",135110,Dendrophyllia alternata
+210746,Dendrophyllia arbuscula,"van der Horst, 1922",135110,Dendrophyllia arbuscula
+346423,Dendrophyllia boschmai,"van der Horst, 1926",135110,Dendrophyllia boschmai
+286965,Dendrophyllia californica,"Durham, 1947",135110,Dendrophyllia californica
+286966,Dendrophyllia carleenae,"Nemenzo, 1983",135110,Dendrophyllia carleenae
+286967,Dendrophyllia cecilliana,"Milne Edwards & Haime, 1848",135110,Dendrophyllia cecilliana
+286968,Dendrophyllia cladonia,"van der Horst, 1927",135110,Dendrophyllia cladonia
+1261583,Dendrophyllia compressa,"Eguchi & Sazaki, 1973",135110,Dendrophyllia compressa
+135185,Dendrophyllia cornigera,"(Lamarck, 1816)",135110,Dendrophyllia cornigera
+286969,Dendrophyllia cribrosa,"Milne Edwards & Haime, 1851",135110,Dendrophyllia cribrosa
+286970,Dendrophyllia dilatata,"van der Horst, 1927",135110,Dendrophyllia dilatata
+286971,Dendrophyllia florulenta,"Alcock, 1902",135110,Dendrophyllia florulenta
+286972,Dendrophyllia futojiku,"Ogawa & Takahashi, 2000",135110,Dendrophyllia futojiku
+411184,Dendrophyllia granosa,"Studer, 1878",135110,Dendrophyllia granosa
+286973,Dendrophyllia ijimai,"Eguchi, 1968",135110,Dendrophyllia ijimai
+286974,Dendrophyllia incisa,"(Crossland, 1952)",135110,Dendrophyllia incisa
+286975,Dendrophyllia indica,"Pillai, 1969",135110,Dendrophyllia indica
+286976,Dendrophyllia johnsoni,"Cairns, 1991",135110,Dendrophyllia johnsoni
+135186,Dendrophyllia laboreli,"Zibrowius & Brito, 1984",135110,Dendrophyllia laboreli
+286977,Dendrophyllia minima,"Ogawa & Takahashi, 2000",135110,Dendrophyllia minima
+210750,Dendrophyllia minuscula,"Bourne, 1905",135110,Dendrophyllia minuscula
+286978,Dendrophyllia oldroydae,"Oldroyd, 1924",135110,Dendrophyllia oldroydae
+286979,Dendrophyllia paragracilis,"Ogawa & Takahashi, 2000",135110,Dendrophyllia paragracilis
+286980,Dendrophyllia radians,"(Wright, 1882)",135110,Dendrophyllia radians
+135187,Dendrophyllia ramea,"(Linnaeus, 1758)",135110,Dendrophyllia ramea
+210749,Dendrophyllia robusta,"(Bourne, 1905)",135110,Dendrophyllia robusta
+1543471,Dendrophyllia romanoae,"Kitahara & Cairns, 2021",135110,Dendrophyllia romanoae
+286981,Dendrophyllia suprarbuscula,"Ogawa & Takahashi, 2000",135110,Dendrophyllia suprarbuscula
+286982,Dendrophyllia velata,"Crossland, 1952",135110,Dendrophyllia velata
+1543266,Cladopsammia alisae,"Kitahara & Cairns, 2021",135109,Cladopsammia alisae
+1543330,Cladopsammia cheni,"Kitahara & Cairns, 2021",135109,Cladopsammia cheni
+286956,Cladopsammia echinata,"Cairns, 1984",135109,Cladopsammia echinata
+286957,Cladopsammia eguchii,"(Wells, 1982)",135109,Cladopsammia eguchii
+286958,Cladopsammia gracilis,"(Milne Edwards & Haime, 1848)",135109,Cladopsammia gracilis
+286959,Cladopsammia manuelensis,"(Chevalier, 1966)",135109,Cladopsammia manuelensis
+135183,Cladopsammia rolandi,"Lacaze-Duthiers, 1897",135109,Cladopsammia rolandi
+286960,Cladopsammia willeyi,"(Gardiner, 1900)",135109,Cladopsammia willeyi
+289502,Bathypsammia fallosocialis,"Squires, 1959",267260,Bathypsammia fallosocialis
+289503,Bathypsammia tintinnabulum,"(Pourtalès, 1868)",267260,Bathypsammia tintinnabulum
+743504,Balanopsammia wirtzi,"Ocaña & Brito, 2013",743503,Balanopsammia wirtzi
+1289843,Balanophyllia affinis,"Semper, 1872",135108,Balanophyllia affinis
+286906,Balanophyllia (Eupsammia) caribbeana,"Cairns, 1977",509951,Balanophyllia (Eupsammia) caribbeana
+286907,Balanophyllia (Eupsammia) carinata,"(Semper, 1872)",509951,Balanophyllia (Eupsammia) carinata
+1543263,Balanophyllia (Eupsammia) disjuncta,"Kitahara & Cairns, 2021",509951,Balanophyllia (Eupsammia) disjuncta
+286929,Balanophyllia (Eupsammia) imperialis,"Saville Kent, 1871",509951,Balanophyllia (Eupsammia) imperialis
+510035,Balanophyllia (Eupsammia) pittieri,"Vaughan, 1919",509951,Balanophyllia (Eupsammia) pittieri
+286942,Balanophyllia (Eupsammia) regalis,"(Alcock, 1893)",509951,Balanophyllia (Eupsammia) regalis
+286901,Balanophyllia (Balanophyllia) bairdiana,"Milne Edwards & Haime, 1848",509950,Balanophyllia (Balanophyllia) bairdiana
+286902,Balanophyllia (Balanophyllia) bayeri,"Cairns, 1979",509950,Balanophyllia (Balanophyllia) bayeri
+286903,Balanophyllia (Balanophyllia) bonaespei,"van der Horst, 1938",509950,Balanophyllia (Balanophyllia) bonaespei
+286905,Balanophyllia (Balanophyllia) capensis,"Verrill, 1866",509950,Balanophyllia (Balanophyllia) capensis
+286908,Balanophyllia (Balanophyllia) cedrosensis,"Durham, 1947",509950,Balanophyllia (Balanophyllia) cedrosensis
+135179,Balanophyllia (Balanophyllia) cellulosa,"Duncan, 1873",509950,Balanophyllia (Balanophyllia) cellulosa
+173036,Balanophyllia (Balanophyllia) chnous,"Squires, 1962",509950,Balanophyllia (Balanophyllia) chnous
+286909,Balanophyllia (Balanophyllia) corniculans,"(Alcock, 1902)",509950,Balanophyllia (Balanophyllia) corniculans
+286910,Balanophyllia (Balanophyllia) cornu,"Moseley, 1880",509950,Balanophyllia (Balanophyllia) cornu
+286911,Balanophyllia (Balanophyllia) crassiseptum,"Cairns & Zibrowius, 1997",509950,Balanophyllia (Balanophyllia) crassiseptum
+286912,Balanophyllia (Balanophyllia) crassitheca,"Cairns, 1995",509950,Balanophyllia (Balanophyllia) crassitheca
+216153,Balanophyllia (Balanophyllia) cumingii,"Milne Edwards & Haime, 1848",509950,Balanophyllia (Balanophyllia) cumingii
+286913,Balanophyllia (Balanophyllia) cyathoides,"(Pourtalès, 1871)",509950,Balanophyllia (Balanophyllia) cyathoides
+286914,Balanophyllia (Balanophyllia) dentata,"Tenison-Woods, 1879",509950,Balanophyllia (Balanophyllia) dentata
+286915,Balanophyllia (Balanophyllia) desmophyllioides,"Vaughan, 1907",509950,Balanophyllia (Balanophyllia) desmophyllioides
+286916,Balanophyllia (Balanophyllia) diademata,"van der Horst, 1927",509950,Balanophyllia (Balanophyllia) diademata
+216155,Balanophyllia (Balanophyllia) diffusa,"Harrison & Poole, 1909",509950,Balanophyllia (Balanophyllia) diffusa
+411149,Balanophyllia (Balanophyllia) dilatata,"Dennant, 1904",509950,Balanophyllia (Balanophyllia) dilatata
+286917,Balanophyllia (Balanophyllia) dineta,"Cairns, 1977",509950,Balanophyllia (Balanophyllia) dineta
+286918,Balanophyllia (Balanophyllia) diomedeae,"Vaughan, 1907",509950,Balanophyllia (Balanophyllia) diomedeae
+286919,Balanophyllia (Balanophyllia) dubia,"(Semper, 1872)",509950,Balanophyllia (Balanophyllia) dubia
+286920,Balanophyllia (Balanophyllia) elegans,"Verrill, 1864",509950,Balanophyllia (Balanophyllia) elegans
+135180,Balanophyllia (Balanophyllia) europaea,"(Risso, 1827)",509950,Balanophyllia (Balanophyllia) europaea
+286923,Balanophyllia (Balanophyllia) floridana,"Pourtalès, 1868",509950,Balanophyllia (Balanophyllia) floridana
+286924,Balanophyllia (Balanophyllia) galapagensis,"Vaughan, 1906",509950,Balanophyllia (Balanophyllia) galapagensis
+286925,Balanophyllia (Balanophyllia) gemma,"(Moseley, 1880)",509950,Balanophyllia (Balanophyllia) gemma
+216154,Balanophyllia (Balanophyllia) gemmifera,"Klunzinger, 1879",509950,Balanophyllia (Balanophyllia) gemmifera
+286926,Balanophyllia (Balanophyllia) generatrix,"Cairns & Zibrowius, 1997",509950,Balanophyllia (Balanophyllia) generatrix
+286927,Balanophyllia (Balanophyllia) gigas,"Moseley, 1880",509950,Balanophyllia (Balanophyllia) gigas
+286928,Balanophyllia (Balanophyllia) hadros,"Cairns, 1979",509950,Balanophyllia (Balanophyllia) hadros
+510189,Balanophyllia (Balanophyllia) helenae,"Duncan, 1876",509950,Balanophyllia (Balanophyllia) helenae
+1746217,Balanophyllia (Balanophyllia) italica,"(Michelin, 1841)",509950,Balanophyllia (Balanophyllia) italica
+286930,Balanophyllia (Balanophyllia) iwayamaensis,"Abe, 1938",509950,Balanophyllia (Balanophyllia) iwayamaensis
+286931,Balanophyllia (Balanophyllia) japonica,"Cairns, 2001",509950,Balanophyllia (Balanophyllia) japonica
+510365,Balanophyllia (Balanophyllia) kalakauai,"Wright, 1882",509950,Balanophyllia (Balanophyllia) kalakauai
+286933,Balanophyllia (Balanophyllia) laysanensis,"Vaughan, 1907",509950,Balanophyllia (Balanophyllia) laysanensis
+173038,Balanophyllia (Balanophyllia) malouinensis,"Squires, 1961",509950,Balanophyllia (Balanophyllia) malouinensis
+286935,Balanophyllia (Balanophyllia) merguiensis,"Duncan, 1889",509950,Balanophyllia (Balanophyllia) merguiensis
+286936,Balanophyllia (Balanophyllia) palifera,"Pourtalès, 1878",509950,Balanophyllia (Balanophyllia) palifera
+286937,Balanophyllia (Balanophyllia) parallela,"(Semper, 1872)",509950,Balanophyllia (Balanophyllia) parallela
+286938,Balanophyllia (Balanophyllia) parvula,"Moseley, 1880",509950,Balanophyllia (Balanophyllia) parvula
+286941,Balanophyllia (Balanophyllia) profundicella,"Gardiner, 1899",509950,Balanophyllia (Balanophyllia) profundicella
+216152,Balanophyllia (Balanophyllia) rediviva,"Moseley, 1880",509950,Balanophyllia (Balanophyllia) rediviva
+135181,Balanophyllia (Balanophyllia) regia,"Gosse, 1853",509950,Balanophyllia (Balanophyllia) regia
+286943,Balanophyllia (Balanophyllia) scabra,"Alcock, 1893",509950,Balanophyllia (Balanophyllia) scabra
+286944,Balanophyllia (Balanophyllia) scabrosa,"(Dana, 1846)",509950,Balanophyllia (Balanophyllia) scabrosa
+286945,Balanophyllia (Balanophyllia) serrata,"Cairns & Zibrowius, 1997",509950,Balanophyllia (Balanophyllia) serrata
+286946,Balanophyllia (Balanophyllia) spongiosa,"Cairns, 2004",509950,Balanophyllia (Balanophyllia) spongiosa
+510190,Balanophyllia (Balanophyllia) striata,"Duncan, 1876",509950,Balanophyllia (Balanophyllia) striata
+286949,Balanophyllia (Balanophyllia) taprobanae,"Bourne, 1905",509950,Balanophyllia (Balanophyllia) taprobanae
+286950,Balanophyllia (Balanophyllia) tenuis,"van der Horst, 1922",509950,Balanophyllia (Balanophyllia) tenuis
+135182,Balanophyllia (Balanophyllia) thalassae,"Zibrowius, 1980",509950,Balanophyllia (Balanophyllia) thalassae
+286954,Balanophyllia (Balanophyllia) wellsi,"Cairns, 1977",509950,Balanophyllia (Balanophyllia) wellsi
+286955,Balanophyllia (Balanophyllia) yongei,"Crossland, 1952",509950,Balanophyllia (Balanophyllia) yongei
+1424900,Atlantia caboverdiana,"(Ocaña & Brito, 2015)",1424899,Atlantia caboverdiana
+1547963,Atlantia denticulata,"Filander & Kitahara, 2021",1424899,Atlantia denticulata
+135178,Astroides calycularis,"(Pallas, 1766)",135107,Astroides calycularis
+135174,Thalamophyllia gasti,"(Döderlein, 1913)",135104,Thalamophyllia gasti
+286867,Thalamophyllia gombergi,"Cairns, 1979",135104,Thalamophyllia gombergi
+286868,Thalamophyllia riisei,"(Duchassaing & Michelotti, 1860)",135104,Thalamophyllia riisei
+1543489,Thalamophyllia senaria,"Kitahara & Cairns, 2021",135104,Thalamophyllia senaria
+286869,Thalamophyllia tenuescens,"(Gardiner, 1899)",135104,Thalamophyllia tenuescens
+865545,Thalamophyllia wirtzi,"Ocaña & Brito, 2015",135104,Thalamophyllia wirtzi
+1824973,Pseudomadrepora carolina,"(Pourtalès, 1871)",1824972,Pseudomadrepora carolina
+289199,Pavona bipartita,"Nemenzo, 1979",206614,Pavona bipartita
+207312,Pavona cactus,"(Forskål, 1775)",206614,Pavona cactus
+289200,Pavona chiriquiensis,"Glynn, Maté & Stemann, 2001",206614,Pavona chiriquiensis
+207318,Pavona clavus,"(Dana, 1846)",206614,Pavona clavus
+207319,Pavona danai,"(Milne Edwards, 1860)",206614,Pavona danai
+207320,Pavona decussata,"(Dana, 1846)",206614,Pavona decussata
+207295,Pavona diffluens,"(Lamarck, 1816)",206614,Pavona diffluens
+207313,Pavona diminuta,"Veron, 1990",206614,Pavona diminuta
+759212,Pavona distincta,"Latypov, 2014",206614,Pavona distincta
+207311,Pavona divaricata,"(Lamarck, 1816)",206614,Pavona divaricata
+207315,Pavona duerdeni,"Vaughan, 1907",206614,Pavona duerdeni
+207306,Pavona explanulata,"(Lamarck, 1816)",206614,Pavona explanulata
+207307,Pavona frondifera,"(Lamarck, 1816)",206614,Pavona frondifera
+1847923,Pavona giannii,"Benzoni, 2025",206614,Pavona giannii
+289201,Pavona gigantea,"(Verrill, 1869)",206614,Pavona gigantea
+207309,Pavona maldivensis,"(Gardiner, 1905)",206614,Pavona maldivensis
+207302,Pavona minor,"(Brüggemann, 1879)",206614,Pavona minor
+207317,Pavona minuta,"Wells, 1954",206614,Pavona minuta
+207303,Pavona varians,"(Verrill, 1864)",206614,Pavona varians
+207301,Pavona venosa,"(Ehrenberg, 1834)",206614,Pavona venosa
+289202,Pavona xarifae,"Scheer & Pillai, 1974",206614,Pavona xarifae
+288717,Leptoseris amitoriensis,"Veron, 1990",206048,Leptoseris amitoriensis
+288718,Leptoseris cailleti,"(Duchassaing & Michelotti, 1864)",206048,Leptoseris cailleti
+207289,Leptoseris explanata,"Yabe & Sugiyama, 1941",206048,Leptoseris explanata
+207286,Leptoseris foliosa,"Dinesen, 1980",206048,Leptoseris foliosa
+207280,Leptoseris fragilis,"Milne Edwards & Haime, 1849",206048,Leptoseris fragilis
+207284,Leptoseris gardineri,"van der Horst, 1921",206048,Leptoseris gardineri
+759334,Leptoseris glabra,"Dinesen, 1980",206048,Leptoseris glabra
+207291,Leptoseris hawaiiensis,"Vaughan, 1907",206048,Leptoseris hawaiiensis
+207279,Leptoseris incrustans,"(Quelch, 1886)",206048,Leptoseris incrustans
+708973,Leptoseris kalayaanensis,"Licuanan & Alino, 2009",206048,Leptoseris kalayaanensis
+207283,Leptoseris mycetoseroides,"Wells, 1954",206048,Leptoseris mycetoseroides
+207278,Leptoseris papyracea,"(Dana, 1846)",206048,Leptoseris papyracea
+207282,Leptoseris scabra,"Vaughan, 1907",206048,Leptoseris scabra
+207290,Leptoseris solida,"(Quelch, 1886)",206048,Leptoseris solida
+288719,Leptoseris striata,"Fenner & Veron, 2000",206048,Leptoseris striata
+708972,Leptoseris troglodyta,"Hoeksema, 2012",206048,Leptoseris troglodyta
+207288,Leptoseris tubulifera,"Vaughan, 1907",206048,Leptoseris tubulifera
+207287,Leptoseris yabei,"(Pillai & Scheer, 1976)",206048,Leptoseris yabei
+290083,Helioseris cucullata,"(Ellis & Solander, 1786)",267476,Helioseris cucullata
+759207,Gardineroseris pavonoides,"Latypov & Dautova, 1998",204594,Gardineroseris pavonoides
+207274,Gardineroseris planulata,"(Dana, 1846)",204594,Gardineroseris planulata
+289783,Dactylotrochus cervicornis,"(Moseley, 1880)",267368,Dactylotrochus cervicornis
+287911,Agaricia agaricites,"(Linnaeus, 1758)",204464,Agaricia agaricites
+287912,Agaricia fragilis,"Dana, 1846",204464,Agaricia fragilis
+287913,Agaricia grahamae,"Wells, 1973",204464,Agaricia grahamae
+287914,Agaricia humilis,"Verrill, 1901",204464,Agaricia humilis
+287915,Agaricia lamarcki,"Milne Edwards & Haime, 1851",204464,Agaricia lamarcki
+287916,Agaricia tenuifolia,"Dana, 1846",204464,Agaricia tenuifolia
+287917,Agaricia undata,"(Ellis & Solander, 1786)",204464,Agaricia undata
+207144,Montipora aequituberculata,"Bernard, 1897",203834,Montipora aequituberculata
+287690,Montipora altasepta,"Nemenzo, 1967",203834,Montipora altasepta
+287691,Montipora angulata,"(Lamarck, 1816)",203834,Montipora angulata
+287692,Montipora aspergillus,"Veron, DeVantier & Turak, 2000",203834,Montipora aspergillus
+287693,Montipora australiensis,"Bernard, 1897",203834,Montipora australiensis
+869368,Montipora berryi,"Hoffmeister, 1925",203834,Montipora berryi
+287694,Montipora cactus,"Bernard, 1897",203834,Montipora cactus
+287695,Montipora calcarea,"Bernard, 1897",203834,Montipora calcarea
+287696,Montipora caliculata,"(Dana, 1846)",203834,Montipora caliculata
+287697,Montipora capitata,"(Dana, 1846)",203834,Montipora capitata
+287698,Montipora capricornis,"Veron, 1985",203834,Montipora capricornis
+1287508,Montipora carinata,"Nemenzo, 1967",203834,Montipora carinata
+287699,Montipora cebuensis,"Nemenzo, 1976",203834,Montipora cebuensis
+207150,Montipora circumvallata,"(Hemprich & Ehrenberg, 1834)",203834,Montipora circumvallata
+430667,Montipora cocosensis,"Vaughan, 1918",203834,Montipora cocosensis
+287700,Montipora confusa,"Nemenzo, 1967",203834,Montipora confusa
+1263760,Montipora conicula,"Wells, 1954",203834,Montipora conicula
+287701,Montipora corbettensis,"Veron & Wallace, 1984",203834,Montipora corbettensis
+287702,Montipora crassituberculata,"Bernard, 1897",203834,Montipora crassituberculata
+1617333,Montipora crypta,"Veron, 2000",203834,Montipora crypta
+207152,Montipora danae,"Milne Edwards & Haime, 1851",203834,Montipora danae
+287704,Montipora delicatula,"Veron, 2000",203834,Montipora delicatula
+207185,Montipora digitata,"(Dana, 1846)",203834,Montipora digitata
+411235,Montipora dilatata,"Studer, 1901",203834,Montipora dilatata
+287705,Montipora echinata,"Veron, DeVantier & Turak, 2000",203834,Montipora echinata
+207162,Montipora edwardsi,"Bernard, 1897",203834,Montipora edwardsi
+207163,Montipora efflorescens,"Bernard, 1897",203834,Montipora efflorescens
+207169,Montipora effusa,"(Dana, 1846)",203834,Montipora effusa
+1581035,Montipora ehrenbergii,"Verrill, 1872",203834,Montipora ehrenbergii
+207161,Montipora explanata,"Brüggemann, 1879",203834,Montipora explanata
+207174,Montipora flabellata,"Studer, 1901",203834,Montipora flabellata
+287706,Montipora florida,"Nemenzo, 1967",203834,Montipora florida
+287707,Montipora floweri,"Wells, 1954",203834,Montipora floweri
+207182,Montipora foliosa,"(Pallas, 1766)",203834,Montipora foliosa
+759799,Montipora fossae,"Crossland, 1952",203834,Montipora fossae
+207133,Montipora foveolata,"(Dana, 1846)",203834,Montipora foveolata
+758512,Montipora fragosa,"Verrill, 1869",203834,Montipora fragosa
+207165,Montipora friabilis,"Bernard, 1897",203834,Montipora friabilis
+287708,Montipora gaimardi,"Bernard, 1897",203834,Montipora gaimardi
+207183,Montipora gracilis,"Klunzinger, 1879",203834,Montipora gracilis
+287709,Montipora grisea,"Bernard, 1897",203834,Montipora grisea
+287710,Montipora hemispherica,"Veron, 2000",203834,Montipora hemispherica
+207164,Montipora hispida,"(Dana, 1846)",203834,Montipora hispida
+287712,Montipora hodgsoni,"Veron, 2000",203834,Montipora hodgsoni
+287713,Montipora hoffmeisteri,"Wells, 1954",203834,Montipora hoffmeisteri
+287714,Montipora incrassata,"(Dana, 1846)",203834,Montipora incrassata
+207186,Montipora informis,"Bernard, 1897",203834,Montipora informis
+1289842,Montipora jonesi,"Pillai, 1986",203834,Montipora jonesi
+287715,Montipora kellyi,"Veron, 2000",203834,Montipora kellyi
+759797,Montipora libera,"Bernard, 1897",203834,Montipora libera
+207141,Montipora lobulata,"Bernard, 1897",203834,Montipora lobulata
+287716,Montipora mactanensis,"Nemenzo, 1979",203834,Montipora mactanensis
+207188,Montipora maeandrina,"(Hemprich & Ehrenberg, 1834)",203834,Montipora maeandrina
+287717,Montipora malampaya,"Nemenzo, 1967",203834,Montipora malampaya
+759931,Montipora maldivensis,"Pillai & Scheer, 1976",203834,Montipora maldivensis
+862560,Montipora manauliensis,"Pillai, 1967",203834,Montipora manauliensis
+1263761,Montipora marshallensis,"Wells, 1954",203834,Montipora marshallensis
+207190,Montipora millepora,"Crossland, 1952",203834,Montipora millepora
+207137,Montipora mollis,"Bernard, 1897",203834,Montipora mollis
+207153,Montipora monasteriata,"(Forskål, 1775)",203834,Montipora monasteriata
+287718,Montipora niugini,"Veron, 2000",203834,Montipora niugini
+287719,Montipora nodosa,"(Dana, 1846)",203834,Montipora nodosa
+287720,Montipora orientalis,"Nemenzo, 1967",203834,Montipora orientalis
+287721,Montipora pachytuberculata,"Veron, DeVantier & Turak, 2000",203834,Montipora pachytuberculata
+287722,Montipora palawanensis,"Veron, 2000",203834,Montipora palawanensis
+207149,Montipora patula,"Verrill, 1869",203834,Montipora patula
+207180,Montipora peltiformis,"Bernard, 1897",203834,Montipora peltiformis
+207157,Montipora ramosa,"Bernard, 1897",203834,Montipora ramosa
+759798,Montipora rotunda,"Bernard, 1897",203834,Montipora rotunda
+287724,Montipora samarensis,"Nemenzo, 1967",203834,Montipora samarensis
+287725,Montipora saudii,"Turak, DeVantier & Veron, 2000",203834,Montipora saudii
+287726,Montipora setosa,"Nemenzo, 1976",203834,Montipora setosa
+367840,Montipora sinensis,"Bernard, 1897",203834,Montipora sinensis
+759929,Montipora sinuosa,"Pillai & Scheer, 1976",203834,Montipora sinuosa
+207168,Montipora spongiosa,"(Hemprich & Ehrenberg, 1834)",203834,Montipora spongiosa
+207135,Montipora spongodes,"Bernard, 1897",203834,Montipora spongodes
+207138,Montipora spumosa,"(Lamarck, 1816)",203834,Montipora spumosa
+1287567,Montipora stalagmites,"Ortmann, 1888",203834,Montipora stalagmites
+207179,Montipora stellata,"Bernard, 1897",203834,Montipora stellata
+287727,Montipora stilosa,"(Hemprich & Ehrenberg, 1834)",203834,Montipora stilosa
+759932,Montipora suvadivae,"Pillai & Scheer, 1976",203834,Montipora suvadivae
+287729,Montipora taiwanensis,"Veron, 2000",203834,Montipora taiwanensis
+287730,Montipora tortuosa,"(Dana, 1846)",203834,Montipora tortuosa
+1317852,Montipora truncata,"Zou, 1975",203834,Montipora truncata
+207156,Montipora tuberculosa,"(Lamarck, 1816)",203834,Montipora tuberculosa
+207142,Montipora turgescens,"Bernard, 1897",203834,Montipora turgescens
+287731,Montipora turtlensis,"Veron & Wallace, 1984",203834,Montipora turtlensis
+207167,Montipora undata,"Bernard, 1897",203834,Montipora undata
+430668,Montipora vaughani,"Hoffmeister, 1925",203834,Montipora vaughani
+207139,Montipora venosa,"(Ehrenberg, 1834)",203834,Montipora venosa
+207136,Montipora verrilli,"Vaughan, 1907",203834,Montipora verrilli
+207146,Montipora verrucosa,"(Lamarck, 1816)",203834,Montipora verrucosa
+763794,Montipora verruculosa,"Veron, 2000",203834,Montipora verruculosa
+287733,Montipora vietnamensis,"Veron, 2000",203834,Montipora vietnamensis
+730688,Isopora brueggemanni,"(Brook, 1891)",730685,Isopora brueggemanni
+730691,Isopora crateriformis,"(Gardiner, 1898)",730685,Isopora crateriformis
+730687,Isopora cuneata,"(Dana, 1846)",730685,Isopora cuneata
+741332,Isopora elizabethensis,"(Veron, 2000)",730685,Isopora elizabethensis
+730686,Isopora palifera,"(Lamarck, 1816)",730685,Isopora palifera
+730689,Isopora togianensis,"(Wallace, 1997)",730685,Isopora togianensis
+289896,Enigmopora darveliensis,"Ditlev, 2003",267414,Enigmopora darveliensis
+717590,Astreopora acroporina,"Wallace, Turak & DeVantier, 2011",204599,Astreopora acroporina
+717589,Astreopora cenderawasih,"Wallace, Turak & DeVantier, 2011",204599,Astreopora cenderawasih
+287943,Astreopora cucullata,"Lamberts, 1980",204599,Astreopora cucullata
+207129,Astreopora expansa,"(Brüggemann, 1877)",204599,Astreopora expansa
+287944,Astreopora explanata,"Veron, 1985",204599,Astreopora explanata
+207124,Astreopora gracilis,"Bernard, 1896",204599,Astreopora gracilis
+207131,Astreopora incrustans,"Bernard, 1896",204599,Astreopora incrustans
+287945,Astreopora lambertsi,"Moll & Best, 1984",204599,Astreopora lambertsi
+207125,Astreopora listeri,"Bernard, 1896",204599,Astreopora listeri
+759203,Astreopora longisepta,"Latypov, 2014",204599,Astreopora longisepta
+287946,Astreopora macrostoma,"Veron & Wallace, 1984",204599,Astreopora macrostoma
+717591,Astreopora montiporina,"Wallace, Turak & DeVantier, 2011",204599,Astreopora montiporina
+287947,Astreopora moretonensis,"Veron & Wallace, 1984",204599,Astreopora moretonensis
+207128,Astreopora myriophthalma,"(Lamarck, 1816)",204599,Astreopora myriophthalma
+207123,Astreopora ocellata,"Bernard, 1896",204599,Astreopora ocellata
+207127,Astreopora randalli,"Lamberts, 1980",204599,Astreopora randalli
+430660,Astreopora scabra,"Lamberts, 1982",204599,Astreopora scabra
+287948,Astreopora suggesta,"Wells, 1954",204599,Astreopora suggesta
+212177,Anacropora forbesi,"Ridley, 1884",206932,Anacropora forbesi
+289240,Anacropora matthaii,"Pillai, 1973",206932,Anacropora matthaii
+289241,Anacropora pillai,"Veron, 2000",206932,Anacropora pillai
+289242,Anacropora puertogalerae,"Nemenzo, 1964",206932,Anacropora puertogalerae
+289243,Anacropora reticulata,"Veron & Wallace, 1984",206932,Anacropora reticulata
+289244,Anacropora spinosa,"Rehberg, 1892",206932,Anacropora spinosa
+289245,Anacropora spumosa,"Veron, Turak & DeVantier, 2000",206932,Anacropora spumosa
+1317849,Anacropora tapera,"Zou, Song & Ma, 1975",206932,Anacropora tapera
+207192,Alveopora allingi,"Hoffmeister, 1925",206945,Alveopora allingi
+289254,Alveopora catalai,"Wells, 1968",206945,Alveopora catalai
+207200,Alveopora daedalea,"(Forskål, 1775)",206945,Alveopora daedalea
+289255,Alveopora excelsa,"Verrill, 1864",206945,Alveopora excelsa
+207196,Alveopora fenestrata,"(Lamarck, 1816)",206945,Alveopora fenestrata
+289256,Alveopora gigas,"Veron, 1985",206945,Alveopora gigas
+289257,Alveopora japonica,"Eguchi, 1965",206945,Alveopora japonica
+289258,Alveopora marionensis,"Veron & Pichon, 1982",206945,Alveopora marionensis
+289259,Alveopora minuta,"Veron, 2000",206945,Alveopora minuta
+207202,Alveopora ocellata,"Wells, 1954",206945,Alveopora ocellata
+207198,Alveopora spongiosa,"Dana, 1846",206945,Alveopora spongiosa
+207199,Alveopora superficialis,"Pillai & Scheer, 1976",206945,Alveopora superficialis
+207195,Alveopora tizardi,"Bassett-Smith, 1890",206945,Alveopora tizardi
+207201,Alveopora verrilliana,"Dana, 1846",206945,Alveopora verrilliana
+207203,Alveopora viridis,"Quoy & Gaimard, 1833",206945,Alveopora viridis
+288182,Acropora abrolhosensis,"Veron, 1985",205469,Acropora abrolhosensis
+207083,Acropora abrotanoides,"(Lamarck, 1816)",205469,Acropora abrotanoides
+206991,Acropora aculeus,"(Dana, 1846)",205469,Acropora aculeus
+207020,Acropora acuminata,"(Verrill, 1864)",205469,Acropora acuminata
+1317999,Acropora aduncata,"Zou, 1984",205469,Acropora aduncata
+207063,Acropora africana,"(Brook, 1893)",205469,Acropora africana
+288183,Acropora akajimensis,"Veron, 1990",205469,Acropora akajimensis
+207024,Acropora anthocercis,"(Brook, 1893)",205469,Acropora anthocercis
+288184,Acropora arabensis,"Hodgson & Carpenter, 1995",205469,Acropora arabensis
+741331,Acropora arafura,"Wallace, Done & Muir, 2012",205469,Acropora arafura
+207011,Acropora aspera,"(Dana, 1846)",205469,Acropora aspera
+207052,Acropora austera,"(Dana, 1846)",205469,Acropora austera
+288185,Acropora awi,"Wallace & Wolstenholme, 1998",205469,Acropora awi
+288187,Acropora batunai,"Wallace, 1997",205469,Acropora batunai
+1696801,Acropora bifaria,"(Brook, 1892)",205469,Acropora bifaria
+430640,Acropora bifurcata,"Nemenzo, 1971",205469,Acropora bifurcata
+207102,Acropora branchi,"Riegl, 1995",205469,Acropora branchi
+206999,Acropora bushyensis,"Veron & Wallace, 1984",205469,Acropora bushyensis
+207013,Acropora capillaris,"(Klunzinger, 1879)",205469,Acropora capillaris
+288188,Acropora cardenae,"Wells, 1985",205469,Acropora cardenae
+288189,Acropora carduus,"(Dana, 1846)",205469,Acropora carduus
+288190,Acropora caroliniana,"Nemenzo, 1976",205469,Acropora caroliniana
+207016,Acropora cerealis,"(Dana, 1846)",205469,Acropora cerealis
+206989,Acropora cervicornis,"(Lamarck, 1816)",205469,Acropora cervicornis
+288191,Acropora chesterfieldensis,"Veron & Wallace, 1984",205469,Acropora chesterfieldensis
+207075,Acropora clathrata,"(Brook, 1891)",205469,Acropora clathrata
+207107,Acropora conferta,"(Quelch, 1886)",205469,Acropora conferta
+207095,Acropora cytherea,"(Dana, 1846)",205469,Acropora cytherea
+288195,Acropora dendrum,"(Bassett-Smith, 1890)",205469,Acropora dendrum
+288196,Acropora derawanensis,"Wallace, 1997",205469,Acropora derawanensis
+288197,Acropora desalwii,"Wallace, 1994",205469,Acropora desalwii
+207045,Acropora digitifera,"(Dana, 1846)",205469,Acropora digitifera
+207106,Acropora divaricata,"(Dana, 1846)",205469,Acropora divaricata
+288198,Acropora donei,"Veron & Wallace, 1984",205469,Acropora donei
+288199,Acropora downingi,"Wallace, 1999",205469,Acropora downingi
+751717,Acropora eibli,"Pillai & Scheer, 1976",205469,Acropora eibli
+288200,Acropora elegans,"(Milne Edwards, 1860)",205469,Acropora elegans
+207113,Acropora elseyi,"(Brook, 1892)",205469,Acropora elseyi
+207108,Acropora eurystoma,"(Klunzinger, 1879)",205469,Acropora eurystoma
+288202,Acropora exquisita,"Nemenzo, 1971",205469,Acropora exquisita
+430644,Acropora fastigata,"Nemenzo, 1967",205469,Acropora fastigata
+288203,Acropora fenneri,"Veron, 2000",205469,Acropora fenneri
+288204,Acropora filiformis,"Veron, 2000",205469,Acropora filiformis
+207047,Acropora flabelliformis,"(Milne Edwards, 1860)",205469,Acropora flabelliformis
+207058,Acropora florida,"(Dana, 1846)",205469,Acropora florida
+207097,Acropora gemmifera,"(Brook, 1892)",205469,Acropora gemmifera
+207017,Acropora glauca,"(Brook, 1893)",205469,Acropora glauca
+430645,Acropora globiceps,"(Dana, 1846)",205469,Acropora globiceps
+288205,Acropora gomezi,"Veron, 2000",205469,Acropora gomezi
+207031,Acropora grandis,"(Brook, 1892)",205469,Acropora grandis
+207093,Acropora granulosa,"(Milne Edwards, 1860)",205469,Acropora granulosa
+288206,Acropora halmaherae,"Wallace & Wolstenholme, 1998",205469,Acropora halmaherae
+1826762,Acropora harriottae,"Baird & Rassmussen, 2025",205469,Acropora harriottae
+288207,Acropora hemprichii,"(Ehrenberg, 1834)",205469,Acropora hemprichii
+288208,Acropora hoeksemai,"Wallace, 1997",205469,Acropora hoeksemai
+207006,Acropora horrida,"(Dana, 1846)",205469,Acropora horrida
+207094,Acropora humilis,"(Dana, 1846)",205469,Acropora humilis
+207044,Acropora hyacinthus,"(Dana, 1846)",205469,Acropora hyacinthus
+288210,Acropora indonesia,"Wallace, 1997",205469,Acropora indonesia
+207035,Acropora intermedia,"(Brook, 1891)",205469,Acropora intermedia
+288212,Acropora jacquelineae,"Wallace, 1994",205469,Acropora jacquelineae
+288213,Acropora japonica,"Veron, 2000",205469,Acropora japonica
+1826763,Acropora kalindae,"Crosbie, Baird, Bridge & Rassmussen, 2025",205469,Acropora kalindae
+207111,Acropora kenti,"(Brook, 1892)",205469,Acropora kenti
+288214,Acropora kimbeensis,"Wallace, 1999",205469,Acropora kimbeensis
+288215,Acropora kirstyae,"Veron & Wallace, 1984",205469,Acropora kirstyae
+288216,Acropora kosurini,"Wallace, 1994",205469,Acropora kosurini
+288217,Acropora lamarcki,"Veron, 2000",205469,Acropora lamarcki
+207039,Acropora latistella,"(Brook, 1892)",205469,Acropora latistella
+207057,Acropora listeri,"(Brook, 1893)",205469,Acropora listeri
+288218,Acropora loisetteae,"Wallace, 1994",205469,Acropora loisetteae
+288219,Acropora lokani,"Wallace, 1994",205469,Acropora lokani
+207114,Acropora longicyathus,"(Milne Edwards, 1860)",205469,Acropora longicyathus
+207074,Acropora loripes,"(Brook, 1892)",205469,Acropora loripes
+740834,Acropora lovelli,"Veron & Wallace, 1984",205469,Acropora lovelli
+206994,Acropora lutkeni,"Crossland, 1952",205469,Acropora lutkeni
+207091,Acropora macrostoma,"(Brook, 1891)",205469,Acropora macrostoma
+207046,Acropora microphthalma,"(Verrill, 1869)",205469,Acropora microphthalma
+207023,Acropora millepora,"(Ehrenberg, 1834)",205469,Acropora millepora
+207103,Acropora monticulosa,"(Brüggemann, 1879)",205469,Acropora monticulosa
+206988,Acropora mossambica,"Riegl, 1995",205469,Acropora mossambica
+288225,Acropora multiacuta,"Nemenzo, 1967",205469,Acropora multiacuta
+207007,Acropora muricata,"(Linnaeus, 1758)",205469,Acropora muricata
+207100,Acropora nana,"(Studer, 1879)",205469,Acropora nana
+207009,Acropora nasuta,"(Dana, 1846)",205469,Acropora nasuta
+207051,Acropora natalensis,"Riegl, 1995",205469,Acropora natalensis
+1826765,Acropora nyinggulu,"Bridge & Rassmussen, 2025",205469,Acropora nyinggulu
+288227,Acropora palmata,"(Lamarck, 1816)",205469,Acropora palmata
+207049,Acropora palmerae,"Wells, 1954",205469,Acropora palmerae
+207008,Acropora paniculata,"Verrill, 1902",205469,Acropora paniculata
+430650,Acropora papillare,"Latypov, 1992",205469,Acropora papillare
+207068,Acropora pectinata,"(Brook, 1892)",205469,Acropora pectinata
+207059,Acropora pharaonis,"(Milne Edwards, 1860)",205469,Acropora pharaonis
+288232,Acropora pichoni,"Wallace, 1999",205469,Acropora pichoni
+288233,Acropora plumosa,"Wallace & Wolstenholme, 1998",205469,Acropora plumosa
+207050,Acropora polystoma,"(Brook, 1891)",205469,Acropora polystoma
+288235,Acropora prolifera,"(Lamarck, 1816)",205469,Acropora prolifera
+288236,Acropora proximalis,"Veron, 2000",205469,Acropora proximalis
+288237,Acropora pruinosa,"(Brook, 1893)",205469,Acropora pruinosa
+207015,Acropora pulchra,"(Brook, 1891)",205469,Acropora pulchra
+207061,Acropora recumbens,"(Brook, 1892)",205469,Acropora recumbens
+430653,Acropora retusa,"(Dana, 1846)",205469,Acropora retusa
+288238,Acropora ridzwani,"Ditlev, 2003",205469,Acropora ridzwani
+207000,Acropora robusta,"(Dana, 1846)",205469,Acropora robusta
+288239,Acropora rongelapensis,"Richards & Wallace, 2004",205469,Acropora rongelapensis
+1671529,Acropora rongoi,"Bridge & Cowman, 2024",205469,Acropora rongoi
+288240,Acropora roseni,"Wallace, 1999",205469,Acropora roseni
+288241,Acropora rudis,"(Rehberg, 1892)",205469,Acropora rudis
+763784,Acropora rufa,"Veron, 2000",205469,Acropora rufa
+288243,Acropora russelli,"Wallace, 1994",205469,Acropora russelli
+207055,Acropora samoensis,"(Brook, 1891)",205469,Acropora samoensis
+288244,Acropora sarmentosa,"(Brook, 1892)",205469,Acropora sarmentosa
+207080,Acropora secale,"(Studer, 1878)",205469,Acropora secale
+207040,Acropora selago,"(Studer, 1879)",205469,Acropora selago
+207119,Acropora seriata,"(Ehrenberg, 1834)",205469,Acropora seriata
+288247,Acropora simplex,"Wallace & Wolstenholme, 1998",205469,Acropora simplex
+1826773,Acropora sinensis,"(Brook, 1893)",205469,Acropora sinensis
+718780,Acropora sirikitiae,"Wallace, Phongsuwan & Muir, 2012",205469,Acropora sirikitiae
+288248,Acropora solitaryensis,"Veron & Wallace, 1984",205469,Acropora solitaryensis
+207041,Acropora sordiensis,"Riegl, 1995",205469,Acropora sordiensis
+430654,Acropora spathulata,"(Brook, 1891)",205469,Acropora spathulata
+430655,Acropora speciosa,"(Quelch, 1886)",205469,Acropora speciosa
+207087,Acropora spicifera,"(Dana, 1846)",205469,Acropora spicifera
+1263695,Acropora squamata,"Latypov, 1992",205469,Acropora squamata
+207053,Acropora squarrosa,"(Hemprich & Ehrenberg, 1834)",205469,Acropora squarrosa
+288249,Acropora stoddarti,"Pillai & Scheer, 1976",205469,Acropora stoddarti
+207081,Acropora striata,"(Verrill, 1866)",205469,Acropora striata
+288250,Acropora subglabra,"(Brook, 1891)",205469,Acropora subglabra
+368478,Acropora subulata,"(Dana, 1846)",205469,Acropora subulata
+288251,Acropora suharsonoi,"Wallace, 1994",205469,Acropora suharsonoi
+288252,Acropora sukarnoi,"Wallace, 1997",205469,Acropora sukarnoi
+207085,Acropora surculosa,"(Dana, 1846)",205469,Acropora surculosa
+288253,Acropora tanegashimensis,"Veron, 1990",205469,Acropora tanegashimensis
+288254,Acropora tenella,"(Brook, 1892)",205469,Acropora tenella
+207105,Acropora tenuis,"(Dana, 1846)",205469,Acropora tenuis
+1671530,Acropora tenuissima,"Bonito, Bridge, Fenner & Baird, 2024",205469,Acropora tenuissima
+1826768,Acropora tersa,"Rassmussen, Bridge & Baird, 2025",205469,Acropora tersa
+288257,Acropora torihalimeda,"Wallace, 1994",205469,Acropora torihalimeda
+288259,Acropora tortuosa,"(Dana, 1846)",205469,Acropora tortuosa
+206987,Acropora tuberculosa,"(Milne Edwards, 1860)",205469,Acropora tuberculosa
+1048173,Acropora tubiformis,"Eguchi & Shirai, 1977",205469,Acropora tubiformis
+288260,Acropora tumida,"(Verrill, 1866)",205469,Acropora tumida
+288261,Acropora turaki,"Wallace, 1994",205469,Acropora turaki
+1826771,Acropora uogi,"Randall, Burdick & Bonito, 2025",205469,Acropora uogi
+206995,Acropora valenciennesi,"(Milne Edwards, 1860)",205469,Acropora valenciennesi
+207072,Acropora valida,"(Dana, 1846)",205469,Acropora valida
+430657,Acropora variolosa,"(Klunzinger, 1879)",205469,Acropora variolosa
+288262,Acropora vaughani,"Wells, 1954",205469,Acropora vaughani
+288263,Acropora verweyi,"Veron & Wallace, 1984",205469,Acropora verweyi
+288264,Acropora walindii,"Wallace, 1999",205469,Acropora walindii
+288266,Acropora willisae,"Veron & Wallace, 1984",205469,Acropora willisae
+207032,Acropora yongei,"Veron & Wallace, 1984",205469,Acropora yongei
